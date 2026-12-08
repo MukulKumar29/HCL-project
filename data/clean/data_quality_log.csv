@@ -1,0 +1,60 @@
+check_no,check,column,expected,result,status,action
+1,Row count,all,649 rows,649 rows,PASS,None
+2,Column count,all,33 columns,33 columns,PASS,None
+3,Missing values,all,0,0,PASS,None needed
+4,Exact duplicate rows,all,0,0,PASS,None needed
+5,Leading/trailing spaces,school,0 values,0 values,PASS,None needed
+6,Leading/trailing spaces,sex,0 values,0 values,PASS,None needed
+7,Leading/trailing spaces,address,0 values,0 values,PASS,None needed
+8,Leading/trailing spaces,famsize,0 values,0 values,PASS,None needed
+9,Leading/trailing spaces,Pstatus,0 values,0 values,PASS,None needed
+10,Leading/trailing spaces,Mjob,0 values,0 values,PASS,None needed
+11,Leading/trailing spaces,Fjob,0 values,0 values,PASS,None needed
+12,Leading/trailing spaces,reason,0 values,0 values,PASS,None needed
+13,Leading/trailing spaces,guardian,0 values,0 values,PASS,None needed
+14,Leading/trailing spaces,schoolsup,0 values,0 values,PASS,None needed
+15,Leading/trailing spaces,famsup,0 values,0 values,PASS,None needed
+16,Leading/trailing spaces,paid,0 values,0 values,PASS,None needed
+17,Leading/trailing spaces,activities,0 values,0 values,PASS,None needed
+18,Leading/trailing spaces,nursery,0 values,0 values,PASS,None needed
+19,Leading/trailing spaces,higher,0 values,0 values,PASS,None needed
+20,Leading/trailing spaces,internet,0 values,0 values,PASS,None needed
+21,Leading/trailing spaces,romantic,0 values,0 values,PASS,None needed
+22,Valid category codes,school,"GP, MS",all valid,PASS,None needed
+23,Valid category codes,sex,"F, M",all valid,PASS,None needed
+24,Valid category codes,address,"R, U",all valid,PASS,None needed
+25,Valid category codes,famsize,"GT3, LE3",all valid,PASS,None needed
+26,Valid category codes,Pstatus,"A, T",all valid,PASS,None needed
+27,Valid category codes,Mjob,"at_home, health, other, services, teacher",all valid,PASS,None needed
+28,Valid category codes,Fjob,"at_home, health, other, services, teacher",all valid,PASS,None needed
+29,Valid category codes,reason,"course, home, other, reputation",all valid,PASS,None needed
+30,Valid category codes,guardian,"father, mother, other",all valid,PASS,None needed
+31,Valid category codes,schoolsup,"no, yes",all valid,PASS,None needed
+32,Valid category codes,famsup,"no, yes",all valid,PASS,None needed
+33,Valid category codes,paid,"no, yes",all valid,PASS,None needed
+34,Valid category codes,activities,"no, yes",all valid,PASS,None needed
+35,Valid category codes,nursery,"no, yes",all valid,PASS,None needed
+36,Valid category codes,higher,"no, yes",all valid,PASS,None needed
+37,Valid category codes,internet,"no, yes",all valid,PASS,None needed
+38,Valid category codes,romantic,"no, yes",all valid,PASS,None needed
+39,Numeric range,age,15 to 22,observed 15 to 22,PASS,None needed
+40,Numeric range,Medu,0 to 4,observed 0 to 4,PASS,None needed
+41,Numeric range,Fedu,0 to 4,observed 0 to 4,PASS,None needed
+42,Numeric range,traveltime,1 to 4,observed 1 to 4,PASS,None needed
+43,Numeric range,studytime,1 to 4,observed 1 to 4,PASS,None needed
+44,Numeric range,failures,0 to 3,observed 0 to 3,PASS,None needed
+45,Numeric range,famrel,1 to 5,observed 1 to 5,PASS,None needed
+46,Numeric range,freetime,1 to 5,observed 1 to 5,PASS,None needed
+47,Numeric range,goout,1 to 5,observed 1 to 5,PASS,None needed
+48,Numeric range,Dalc,1 to 5,observed 1 to 5,PASS,None needed
+49,Numeric range,Walc,1 to 5,observed 1 to 5,PASS,None needed
+50,Numeric range,health,1 to 5,observed 1 to 5,PASS,None needed
+51,Numeric range,absences,0 to 93,observed 0 to 32,PASS,None needed
+52,Numeric range,G1,0 to 20,observed 0 to 19,PASS,None needed
+53,Numeric range,G2,0 to 20,observed 0 to 19,PASS,None needed
+54,Numeric range,G3,0 to 20,observed 0 to 19,PASS,None needed
+55,Documentation note,"G1, G2, G3",Documented scale 0-20,Observed maximum is 19 in this file,NOTE,Reported as two separate facts; no change
+56,Documentation note,absences,student.txt documents 0 to 93,Observed 0 to 32,NOTE,Reported as two separate facts; no change
+57,Documentation note,failures,"student.txt text: 'n if 1<=n<3, else 4' (unclear)","Observed values [0, 1, 2, 3]",NOTE,Used as the coded past-failure count exactly as supplied
+58,Record number added,record_no,Unique label 1..N,"1..649, unique=True",ADDED,Technical row label only. NOT an original student ID
+59,Rows removed,all,Only genuinely invalid rows,0 rows removed,PASS,No valid records were deleted
