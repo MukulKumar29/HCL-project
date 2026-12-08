@@ -1,0 +1,11 @@
+kpi,value
+Total records,649.0
+Average G1,11.4
+Average G2,11.57
+Average final grade (G3),11.91
+Median final grade (G3),12.0
+Pass count (G3 >= 10),549.0
+Pass percentage,84.59
+Low-performing records (G3 < 10),100.0
+Low-performing percentage,15.41
+Average absences,3.66

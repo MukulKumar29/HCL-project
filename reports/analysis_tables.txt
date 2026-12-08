@@ -1,0 +1,101 @@
+### KPIs
+Total records                       649.00
+Average G1                           11.40
+Average G2                           11.57
+Average final grade (G3)             11.91
+Median final grade (G3)              12.00
+Pass count (G3 >= 10)               549.00
+Pass percentage                      84.59
+Low-performing records (G3 < 10)    100.00
+Low-performing percentage            15.41
+Average absences                      3.66
+
+### Average G1, G2, G3
+G1    11.40
+G2    11.57
+G3    11.91
+
+### Performance categories
+performance_category
+Fail          100
+Sufficient    201
+Good          154
+Very Good     112
+Excellent      82
+
+### Absences and final grade
+              records  avg_g3  pct_low
+absence_band                          
+0                 244   12.04    13.93
+1-5               234   12.06    13.68
+6-10              122   11.85    18.03
+11+                49   10.65    24.49
+
+### Weekly study time and final grade
+           records  avg_g3  pct_low
+studytime                          
+1              212   10.84    23.58
+2              305   12.09    13.44
+3               97   13.23     7.22
+4               35   13.06     5.71
+
+### Past failures and final grade
+          records  avg_g3  pct_low
+failures                          
+0             549   12.51     9.29
+1              70    8.64    45.71
+2              16    8.81    50.00
+3              14    8.07    64.29
+
+### School and final grade
+        records  avg_g3  pct_low
+school                          
+GP          423   12.58     7.57
+MS          226   10.65    30.09
+
+### Higher-education aspiration and final grade
+        records  avg_g3  pct_low
+higher                          
+no           69    8.80    47.83
+yes         580   12.28    11.55
+
+### Other attributes (average G3 and % low-performing)
+value attribute  records  avg_g3  pct_low
+    F       sex      383   12.25    13.05
+    M       sex      266   11.41    18.80
+    R   address      197   11.09    22.34
+    U   address      452   12.26    12.39
+   no schoolsup      581   11.98    15.83
+  yes schoolsup       68   11.28    11.76
+   no  internet      151   11.03    21.19
+  yes  internet      498   12.17    13.65
+   no      paid      610   11.95    14.92
+  yes      paid       39   11.21    23.08
+   no  romantic      410   12.13    13.17
+  yes  romantic      239   11.52    19.25
+    0      Medu        6   11.67     0.00
+    1      Medu      143   10.80    25.87
+    2      Medu      186   11.66    14.52
+    3      Medu      139   11.92    15.83
+    4      Medu      175   13.07     8.00
+
+### Correlation with final grade G3 (association only, not causation)
+           pearson  spearman
+failures    -0.393    -0.448
+Dalc        -0.205    -0.208
+Walc        -0.177    -0.171
+age         -0.107    -0.066
+health      -0.099    -0.106
+absences    -0.091    -0.159
+goout       -0.088    -0.105
+Fedu         0.212     0.235
+Medu         0.240     0.284
+studytime    0.250     0.275
+G1           0.826     0.883
+G2           0.919     0.944
+
+### Records with G3 = 0
+count = 15, with absences = 0: 15, school MS: 14
+
+### Change G3 - G1
+improved: 344, same: 185, dropped: 120, mean change: 0.51
