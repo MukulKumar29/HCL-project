@@ -1,0 +1,73 @@
+Q1 Overall performance (BQ1)
+ total_records  avg_g1  avg_g2  avg_g3  min_g3  max_g3
+           649    11.4   11.57   11.91       0      19
+
+Q2 Pass and fail percentage, threshold G3 >= 10 (BQ3)
+pass_status  records  percentage
+       Pass      549       84.59
+       Fail      100       15.41
+
+Q3 Performance category distribution (BQ4)
+performance_category  records  percentage
+           Excellent       82       12.63
+           Very Good      112       17.26
+                Good      154       23.73
+          Sufficient      201       30.97
+                Fail      100       15.41
+
+Q4 Average final grade by absence band (BQ5)
+absence_band  records  avg_g3  pct_low_performing
+           0      244   12.04               13.93
+         1-5      234   12.06               13.68
+        6-10      122   11.85               18.03
+         11+       49   10.65               24.49
+
+Q5 Low-performing records by school and sex (BQ6)
+school sex  records  low_performing  pct_low_performing
+    GP   F      237               9                3.80
+    GP   M      186              23               12.37
+    MS   F      146              41               28.08
+    MS   M       80              27               33.75
+
+Q6 Average grades by study time (BQ7)
+ studytime  records  avg_g3  pct_low_performing
+         1      212   10.84               23.58
+         2      305   12.09               13.44
+         3       97   13.23                7.22
+         4       35   13.06                5.71
+
+Q7 Average grades by past failures (BQ7)
+ failures  records  avg_g3  pct_low_performing
+        0      549   12.51                9.29
+        1       70    8.64               45.71
+        2       16    8.81               50.00
+        3       14    8.07               64.29
+
+Q8 Average final grade by school (BQ7)
+school  records  avg_g3  pct_low_performing
+    GP      423   12.58                7.57
+    MS      226   10.65               30.09
+
+Q9 Average final grade by wish to take higher education (BQ7)
+higher  records  avg_g3
+    no       69    8.80
+   yes      580   12.28
+
+Q10 Average grade at each assessment period (G1, G2, G3)
+period  average
+    G1    11.40
+    G2    11.57
+    G3    11.91
+
+Q11 First 10 low-performing records (lowest final grade first)
+ record_no school sex  age  studytime  failures  absences  G1  G2  G3
+       164     GP   M   18          1         2         0  11   9   0
+       441     MS   M   16          2         0         0   7   0   0
+       520     MS   M   16          2         0         0   8   7   0
+       564     MS   M   17          1         1         0   7   0   0
+       568     MS   M   18          1         1         0   4   0   0
+       584     MS   F   18          1         1         0   8   6   0
+       587     MS   F   17          2         0         0   8   8   0
+       598     MS   F   18          2         1         0   9   0   0
+       604     MS   F   18          2         0         0   5   0   0
+       606     MS   F   19          1         1         0   5   0   0
