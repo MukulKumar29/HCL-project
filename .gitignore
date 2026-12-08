@@ -1,0 +1,19 @@
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Private settings and secrets
+.env
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary Office files
+~$*
+
+# Original ZIP downloaded from UCI (only student-por.csv is used)
+student.zip
