@@ -1,0 +1,14 @@
+{
+  "name": "Student Navy",
+  "dataColors": ["#1B3A5C", "#2E6A93", "#4A8FB8", "#7FB5D1", "#A9D1E3", "#C0392B"],
+  "background": "#FFFFFF",
+  "foreground": "#1B3A5C",
+  "tableAccent": "#1B3A5C",
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#EEF6F1" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
