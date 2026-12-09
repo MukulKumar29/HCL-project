@@ -1,0 +1,650 @@
+record_no,school,sex,age,address,famsize,Pstatus,Medu,Fedu,Mjob,Fjob,reason,guardian,traveltime,studytime,failures,schoolsup,famsup,paid,activities,nursery,higher,internet,romantic,famrel,freetime,goout,Dalc,Walc,health,absences,G1,G2,G3,pass_status,performance_category,low_performing,absence_band,studytime_label,category_order,absence_band_order,school_name,sex_label
+1,GP,F,18,U,GT3,A,4,4,at_home,teacher,course,mother,2,2,0,yes,no,no,no,yes,yes,no,no,4,3,4,1,1,3,4,0,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+2,GP,F,17,U,GT3,T,1,1,at_home,other,course,father,1,2,0,no,yes,no,no,no,yes,yes,no,5,3,3,1,1,3,2,9,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+3,GP,F,15,U,LE3,T,1,1,at_home,other,other,mother,1,2,0,yes,no,no,no,yes,yes,yes,no,4,3,2,2,3,3,6,12,13,12,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+4,GP,F,15,U,GT3,T,4,2,health,services,home,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,3,2,2,1,1,5,0,14,14,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+5,GP,F,16,U,GT3,T,3,3,other,other,home,father,1,2,0,no,yes,no,no,yes,yes,no,no,4,3,2,1,2,5,0,11,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+6,GP,M,16,U,LE3,T,4,3,services,other,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,2,1,2,5,6,12,12,13,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Male
+7,GP,M,16,U,LE3,T,2,2,other,other,home,mother,1,2,0,no,no,no,no,yes,yes,yes,no,4,4,4,1,1,3,0,13,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+8,GP,F,17,U,GT3,A,4,4,other,teacher,home,mother,2,2,0,yes,yes,no,no,yes,yes,no,no,4,1,4,1,1,1,2,10,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+9,GP,M,15,U,LE3,A,3,2,services,other,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,2,2,1,1,1,0,15,16,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+10,GP,M,15,U,GT3,T,3,4,other,other,home,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,5,1,1,1,5,0,12,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+11,GP,F,15,U,GT3,T,4,4,teacher,health,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,3,3,3,1,2,2,2,14,14,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+12,GP,F,15,U,GT3,T,2,1,services,other,reputation,father,3,3,0,no,yes,no,yes,yes,yes,yes,no,5,2,2,1,1,4,0,10,12,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+13,GP,M,15,U,LE3,T,4,4,health,services,course,father,1,1,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,3,5,0,12,13,12,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+14,GP,M,15,U,GT3,T,4,3,teacher,other,course,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,5,4,3,1,2,3,0,12,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+15,GP,M,15,U,GT3,A,2,2,other,other,home,other,1,3,0,no,yes,no,no,yes,yes,yes,yes,4,5,2,1,1,3,0,14,14,15,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Male
+16,GP,F,16,U,GT3,T,4,4,health,other,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,4,4,4,1,2,2,6,17,17,17,Pass,Excellent,0,6-10,<2 hours,5,3,Gabriel Pereira,Female
+17,GP,F,16,U,GT3,T,4,4,services,services,reputation,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,3,2,3,1,2,2,10,13,13,14,Pass,Very Good,0,6-10,5-10 hours,4,3,Gabriel Pereira,Female
+18,GP,F,16,U,GT3,T,3,3,other,other,reputation,mother,3,2,0,yes,yes,no,yes,yes,yes,no,no,5,3,2,1,1,4,2,13,14,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+19,GP,M,17,U,GT3,T,3,2,services,services,course,mother,1,1,3,no,yes,yes,yes,yes,yes,yes,no,5,5,5,2,4,5,2,8,8,7,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Male
+20,GP,M,16,U,LE3,T,4,3,health,other,home,father,1,1,0,no,no,no,yes,yes,yes,yes,no,3,1,3,1,3,5,6,12,12,12,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Male
+21,GP,M,15,U,GT3,T,4,3,teacher,other,reputation,mother,1,2,0,no,no,no,no,yes,yes,yes,no,4,4,1,1,1,1,0,12,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+22,GP,M,15,U,GT3,T,4,4,health,health,other,father,1,1,0,no,yes,yes,no,yes,yes,yes,no,5,4,2,1,1,5,0,11,12,12,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+23,GP,M,16,U,LE3,T,4,2,teacher,other,course,mother,1,2,0,no,no,no,yes,yes,yes,yes,no,4,5,1,1,3,5,0,12,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+24,GP,M,16,U,LE3,T,2,2,other,other,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,4,2,4,5,2,10,10,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+25,GP,F,15,R,GT3,T,2,4,services,health,course,mother,1,3,0,yes,yes,no,yes,yes,yes,yes,no,4,3,2,1,1,5,2,10,11,10,Pass,Sufficient,0,1-5,5-10 hours,2,2,Gabriel Pereira,Female
+26,GP,F,16,U,GT3,T,2,2,services,services,home,mother,1,1,0,no,yes,no,no,no,yes,yes,no,1,2,2,1,3,5,6,10,11,12,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Female
+27,GP,M,15,U,GT3,T,2,2,other,other,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,4,2,2,1,2,5,8,11,12,12,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Male
+28,GP,M,15,U,GT3,T,4,2,health,services,other,mother,1,1,0,no,no,no,no,yes,yes,yes,no,2,2,4,2,4,1,0,11,11,11,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+29,GP,M,16,U,LE3,A,3,4,services,other,home,mother,1,2,0,yes,yes,yes,yes,yes,yes,yes,no,5,3,3,1,1,5,2,12,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Male
+30,GP,M,16,U,GT3,T,4,4,teacher,teacher,home,mother,1,2,0,no,yes,yes,yes,yes,yes,yes,yes,4,4,5,5,5,5,4,12,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Male
+31,GP,M,15,U,GT3,T,4,4,health,services,home,mother,1,2,0,no,yes,yes,no,no,yes,yes,no,5,4,2,3,4,5,0,10,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+32,GP,M,15,U,GT3,T,4,4,services,services,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,1,1,1,5,2,15,15,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Male
+33,GP,M,15,R,GT3,T,4,3,teacher,at_home,course,mother,1,2,0,no,yes,no,yes,yes,yes,yes,yes,4,5,2,1,1,5,0,13,14,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+34,GP,M,15,U,LE3,T,3,3,other,other,course,mother,1,2,0,no,no,no,yes,no,yes,yes,no,5,3,2,1,1,2,0,13,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+35,GP,M,16,U,GT3,T,3,2,other,other,home,mother,1,1,0,no,yes,no,no,no,yes,yes,no,5,4,3,1,1,5,4,12,12,12,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+36,GP,F,15,U,GT3,T,2,3,other,other,other,father,2,1,0,no,yes,no,yes,yes,yes,no,no,3,5,1,1,1,5,4,11,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+37,GP,M,15,U,LE3,T,4,3,teacher,services,home,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,5,4,3,1,1,4,0,14,14,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Male
+38,GP,M,16,R,GT3,A,4,4,other,teacher,reputation,mother,2,3,0,no,yes,no,yes,yes,yes,yes,yes,2,4,3,1,1,5,4,13,13,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Male
+39,GP,F,15,R,GT3,T,3,4,services,health,course,mother,1,3,0,yes,yes,no,yes,yes,yes,yes,no,4,3,2,1,1,5,2,11,12,12,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Female
+40,GP,F,15,R,GT3,T,2,2,at_home,other,reputation,mother,1,1,0,yes,yes,no,yes,yes,yes,no,no,4,3,1,1,1,2,8,14,13,12,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Female
+41,GP,F,16,U,LE3,T,2,2,other,other,home,mother,2,2,0,no,yes,no,yes,no,yes,yes,yes,3,3,3,1,2,3,16,11,11,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+42,GP,M,15,U,LE3,T,4,4,teacher,other,home,other,1,1,0,no,yes,no,no,no,yes,yes,yes,5,4,3,2,4,5,8,10,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+43,GP,M,15,U,GT3,T,4,4,services,teacher,course,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,1,5,0,14,15,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+44,GP,M,15,U,GT3,T,2,2,services,services,course,father,1,1,0,yes,yes,no,no,yes,yes,yes,no,5,4,1,1,1,1,0,9,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+45,GP,F,16,U,LE3,T,2,2,other,at_home,course,father,2,2,1,yes,no,no,yes,yes,yes,yes,no,4,3,3,2,2,5,14,10,11,11,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+46,GP,F,15,U,LE3,A,4,3,other,other,course,mother,1,2,0,yes,yes,yes,yes,yes,yes,yes,yes,5,2,2,1,1,5,4,10,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+47,GP,F,16,U,LE3,A,3,3,other,services,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,2,3,5,1,4,3,6,13,12,13,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+48,GP,M,16,U,GT3,T,4,3,health,services,reputation,mother,1,4,0,no,no,no,yes,yes,yes,yes,no,4,2,2,1,1,2,2,17,17,17,Pass,Excellent,0,1-5,>10 hours,5,2,Gabriel Pereira,Male
+49,GP,M,15,U,GT3,T,4,2,teacher,other,home,mother,1,2,0,no,yes,no,no,yes,yes,no,no,4,3,3,2,2,5,4,11,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Male
+50,GP,F,15,U,GT3,T,4,4,services,teacher,other,father,1,2,0,yes,yes,no,yes,no,yes,yes,no,4,4,4,1,1,3,2,13,12,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+51,GP,F,16,U,LE3,T,2,2,services,services,course,mother,3,2,0,no,yes,no,no,yes,yes,yes,no,4,3,3,2,3,4,0,14,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+52,GP,F,15,U,LE3,T,4,2,health,other,other,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,5,0,16,14,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+53,GP,M,15,U,LE3,A,4,2,health,health,other,father,2,1,0,no,no,no,no,yes,yes,no,no,5,5,5,3,4,5,4,10,9,9,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Male
+54,GP,F,15,U,GT3,T,4,4,services,services,course,mother,1,1,0,yes,yes,no,no,yes,yes,yes,no,3,3,4,2,3,5,0,13,12,12,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Female
+55,GP,F,15,U,LE3,A,3,3,other,other,other,mother,1,1,0,no,no,no,no,yes,yes,yes,no,5,3,4,4,4,1,0,13,12,13,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Female
+56,GP,F,16,U,GT3,A,2,1,other,other,other,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,3,4,1,1,2,2,12,13,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+57,GP,F,15,U,GT3,A,4,3,services,services,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,2,1,1,1,0,15,14,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+58,GP,M,15,U,GT3,T,4,4,teacher,health,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,no,no,3,2,2,1,1,5,8,15,15,16,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Male
+59,GP,M,15,U,LE3,T,1,2,other,at_home,home,father,1,2,0,yes,yes,no,yes,yes,yes,yes,no,4,3,2,1,1,5,0,14,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+60,GP,F,16,U,GT3,T,4,2,services,other,course,mother,1,2,0,no,yes,yes,no,yes,yes,yes,no,4,2,3,1,1,5,2,16,15,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Female
+61,GP,F,16,R,GT3,T,4,4,health,teacher,other,mother,1,2,0,no,yes,no,yes,yes,yes,no,no,2,4,4,2,3,4,0,17,16,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+62,GP,F,16,U,GT3,T,1,1,services,services,course,father,4,1,0,yes,yes,no,yes,no,yes,yes,yes,5,5,5,5,5,5,0,10,10,16,Pass,Excellent,0,0,<2 hours,5,1,Gabriel Pereira,Female
+63,GP,F,16,U,LE3,T,1,2,other,services,reputation,father,1,2,0,yes,no,no,yes,yes,yes,yes,no,4,4,3,1,1,1,0,13,13,10,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+64,GP,F,16,U,GT3,T,4,3,teacher,health,home,mother,1,3,0,yes,yes,no,yes,yes,yes,yes,no,3,4,4,2,4,4,0,14,13,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+65,GP,F,15,U,LE3,T,4,3,services,services,reputation,father,1,2,0,yes,no,no,yes,yes,yes,yes,yes,4,4,4,2,4,2,0,13,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+66,GP,F,16,U,LE3,T,4,3,teacher,services,course,mother,3,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,3,1,2,1,2,16,15,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Female
+67,GP,M,15,U,GT3,A,4,4,other,services,reputation,mother,1,4,0,no,yes,no,yes,no,yes,yes,yes,1,3,3,5,5,3,0,11,12,12,Pass,Good,0,0,>10 hours,3,1,Gabriel Pereira,Male
+68,GP,F,16,U,GT3,T,3,1,services,other,course,mother,1,4,0,yes,yes,no,no,yes,yes,yes,no,4,3,3,1,2,5,0,10,9,10,Pass,Sufficient,0,0,>10 hours,2,1,Gabriel Pereira,Female
+69,GP,F,15,R,LE3,T,2,2,health,services,reputation,mother,2,2,0,yes,yes,no,no,yes,yes,yes,no,4,1,3,1,3,4,0,11,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+70,GP,F,15,R,LE3,T,3,1,other,other,reputation,father,2,4,0,no,yes,no,no,no,yes,yes,no,4,4,2,2,3,3,6,15,15,15,Pass,Very Good,0,6-10,>10 hours,4,3,Gabriel Pereira,Female
+71,GP,M,16,U,GT3,T,3,1,other,other,reputation,father,2,4,0,no,yes,no,no,yes,yes,yes,no,4,3,2,1,1,5,2,13,11,11,Pass,Sufficient,0,1-5,>10 hours,2,2,Gabriel Pereira,Male
+72,GP,M,15,U,GT3,T,4,2,other,other,course,mother,1,4,0,no,no,no,no,yes,yes,yes,no,3,3,3,1,1,3,0,11,9,10,Pass,Sufficient,0,0,>10 hours,2,1,Gabriel Pereira,Male
+73,GP,F,15,R,GT3,T,1,1,other,other,reputation,mother,1,2,0,yes,yes,no,no,no,yes,yes,yes,3,3,4,2,4,5,2,13,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+74,GP,M,16,U,GT3,T,3,1,other,other,reputation,mother,1,1,0,no,no,no,yes,yes,yes,no,no,5,3,2,2,2,5,0,13,13,14,Pass,Very Good,0,0,<2 hours,4,1,Gabriel Pereira,Male
+75,GP,F,16,U,GT3,T,3,3,other,services,home,mother,1,2,0,yes,yes,no,yes,yes,yes,yes,no,4,3,3,2,4,5,4,11,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+76,GP,M,15,U,GT3,T,4,3,teacher,other,home,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,2,3,5,0,11,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+77,GP,M,15,U,GT3,T,4,0,teacher,other,course,mother,2,4,0,no,no,no,yes,yes,yes,yes,no,3,4,3,1,1,1,0,12,11,11,Pass,Sufficient,0,0,>10 hours,2,1,Gabriel Pereira,Male
+78,GP,F,16,U,GT3,T,2,2,other,other,reputation,mother,1,4,0,no,no,no,no,yes,yes,yes,yes,5,2,3,1,3,3,1,13,13,13,Pass,Good,0,1-5,>10 hours,3,2,Gabriel Pereira,Female
+79,GP,M,17,U,GT3,T,2,1,other,other,home,mother,2,1,3,yes,yes,no,yes,yes,no,yes,no,4,5,1,1,1,3,0,9,9,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+80,GP,F,16,U,GT3,T,3,4,at_home,other,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,2,4,3,1,2,3,14,12,11,11,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+81,GP,M,15,U,GT3,T,2,3,other,services,course,father,1,1,0,yes,yes,no,yes,no,yes,yes,yes,3,2,2,1,3,3,0,11,11,12,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+82,GP,M,15,U,GT3,T,2,3,other,other,home,mother,1,3,0,yes,no,no,no,no,yes,yes,no,5,3,2,1,2,5,2,10,9,9,Fail,Fail,1,1-5,5-10 hours,1,2,Gabriel Pereira,Male
+83,GP,F,15,U,LE3,T,3,2,services,other,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,4,4,1,1,5,4,12,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+84,GP,M,15,U,LE3,T,2,2,services,services,home,mother,2,2,0,no,no,yes,yes,yes,yes,yes,no,5,3,3,1,3,4,2,13,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Male
+85,GP,F,15,U,GT3,T,1,1,other,other,home,father,1,2,0,no,yes,no,yes,no,yes,yes,no,4,3,2,2,3,4,2,13,12,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+86,GP,F,15,U,GT3,T,4,4,services,services,reputation,father,2,2,0,no,no,no,no,yes,yes,yes,yes,4,4,4,2,3,5,4,12,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+87,GP,F,16,U,LE3,T,2,2,at_home,other,course,mother,1,2,0,no,yes,no,no,yes,yes,no,no,4,3,4,1,2,2,6,13,11,11,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Female
+88,GP,F,15,U,GT3,T,4,2,other,other,reputation,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,3,1,4,15,15,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+89,GP,M,16,U,GT3,T,2,2,services,other,reputation,father,2,2,0,no,no,no,yes,no,yes,yes,no,4,4,2,1,1,3,6,12,10,11,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+90,GP,M,16,U,LE3,A,4,4,teacher,health,reputation,mother,1,2,0,no,yes,no,no,yes,yes,no,no,4,1,3,3,5,5,6,9,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+91,GP,F,16,U,GT3,T,3,3,other,other,home,mother,1,3,0,no,yes,no,no,yes,yes,yes,yes,4,3,3,1,3,4,2,9,11,11,Pass,Sufficient,0,1-5,5-10 hours,2,2,Gabriel Pereira,Female
+92,GP,F,15,U,GT3,T,4,3,services,other,reputation,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,4,5,5,1,3,1,6,14,13,13,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Female
+93,GP,F,16,U,LE3,T,3,1,other,other,home,father,1,2,0,yes,yes,no,no,yes,yes,no,no,3,3,3,2,3,2,0,12,13,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+94,GP,F,16,U,GT3,T,4,2,teacher,services,home,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,1,1,2,13,14,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+95,GP,M,15,U,LE3,T,2,2,services,health,reputation,mother,1,4,0,no,yes,no,yes,yes,yes,yes,no,4,3,4,1,1,4,2,11,12,12,Pass,Good,0,1-5,>10 hours,3,2,Gabriel Pereira,Male
+96,GP,F,15,R,GT3,T,1,1,at_home,other,home,mother,2,4,0,yes,yes,yes,yes,yes,yes,yes,no,3,1,2,1,1,1,4,13,13,13,Pass,Good,0,1-5,>10 hours,3,2,Gabriel Pereira,Female
+97,GP,M,16,R,GT3,T,4,3,services,other,reputation,mother,2,1,0,yes,yes,yes,yes,no,yes,yes,no,3,3,3,1,1,4,6,9,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+98,GP,F,16,U,GT3,T,2,1,other,other,course,mother,1,2,0,no,yes,no,no,yes,yes,no,yes,4,3,5,1,1,5,0,13,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+99,GP,F,16,U,GT3,T,4,4,other,other,reputation,mother,1,1,0,no,no,no,yes,no,yes,yes,no,5,3,4,1,2,1,4,12,13,13,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Female
+100,GP,F,16,U,GT3,T,4,3,other,at_home,course,mother,1,3,0,yes,yes,no,no,yes,yes,yes,no,5,3,5,1,1,3,2,12,13,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Female
+101,GP,M,16,U,GT3,T,4,4,services,services,other,mother,1,1,0,yes,yes,no,yes,yes,yes,yes,no,4,5,5,5,5,4,12,9,9,8,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Male
+102,GP,M,16,U,GT3,T,4,4,services,teacher,other,father,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,4,3,1,1,4,0,16,16,16,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Male
+103,GP,M,15,U,GT3,T,4,4,services,other,course,mother,1,1,0,no,yes,yes,yes,no,yes,yes,no,5,3,3,1,1,5,2,12,13,12,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+104,GP,F,15,U,GT3,T,3,2,services,other,home,mother,2,2,0,yes,yes,no,no,yes,yes,yes,no,4,3,5,1,1,2,16,11,10,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+105,GP,M,15,U,GT3,A,3,4,services,other,course,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,4,1,1,1,0,16,16,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+106,GP,F,15,U,GT3,A,3,3,other,health,reputation,father,1,4,0,yes,no,no,no,yes,yes,no,no,4,3,3,1,1,4,10,10,10,10,Pass,Sufficient,0,6-10,>10 hours,2,3,Gabriel Pereira,Female
+107,GP,F,15,U,GT3,T,2,2,other,other,course,mother,1,4,0,yes,yes,no,no,yes,yes,yes,no,5,1,2,1,1,3,4,10,10,10,Pass,Sufficient,0,1-5,>10 hours,2,2,Gabriel Pereira,Female
+108,GP,M,16,U,GT3,T,3,3,services,other,home,father,1,3,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,1,5,4,13,14,14,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Male
+109,GP,M,15,R,GT3,T,4,4,other,other,home,father,4,4,0,no,yes,no,yes,yes,yes,yes,yes,1,3,5,3,5,1,8,12,10,11,Pass,Sufficient,0,6-10,>10 hours,2,3,Gabriel Pereira,Male
+110,GP,F,16,U,LE3,T,4,4,health,health,other,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,5,4,5,1,1,4,2,15,15,14,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+111,GP,M,15,U,LE3,A,4,4,teacher,teacher,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,5,5,3,1,1,4,4,13,14,14,Pass,Very Good,0,1-5,<2 hours,4,2,Gabriel Pereira,Male
+112,GP,F,16,R,GT3,T,3,3,services,other,reputation,father,1,3,0,yes,yes,no,yes,yes,yes,yes,no,4,1,2,1,1,2,4,11,11,11,Pass,Sufficient,0,1-5,5-10 hours,2,2,Gabriel Pereira,Female
+113,GP,F,16,U,GT3,T,2,2,at_home,other,home,mother,1,2,1,yes,no,no,yes,yes,yes,yes,no,3,1,2,1,1,5,12,8,10,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+114,GP,M,15,U,LE3,T,4,2,teacher,other,course,mother,1,1,0,no,no,no,no,yes,yes,yes,no,3,5,2,1,1,3,10,18,17,18,Pass,Excellent,0,6-10,<2 hours,5,3,Gabriel Pereira,Male
+115,GP,M,15,R,GT3,T,2,1,health,services,reputation,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,4,2,1,1,5,4,10,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+116,GP,M,16,U,GT3,T,4,4,teacher,teacher,course,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,4,1,2,5,6,16,14,14,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Male
+117,GP,M,15,U,GT3,T,4,4,other,teacher,reputation,father,2,2,0,no,yes,no,yes,yes,yes,no,no,4,4,3,1,1,2,4,16,15,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Male
+118,GP,M,16,U,GT3,T,3,3,other,services,home,father,2,1,0,no,no,no,yes,yes,yes,yes,no,5,4,2,1,1,5,6,14,14,15,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Male
+119,GP,M,17,R,GT3,T,1,3,other,other,course,father,3,2,1,no,yes,no,yes,yes,yes,yes,no,5,2,4,1,4,5,14,12,11,11,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Male
+120,GP,M,15,U,GT3,T,3,4,other,other,reputation,father,1,1,0,no,no,no,no,yes,yes,yes,no,3,4,3,1,2,4,2,14,13,14,Pass,Very Good,0,1-5,<2 hours,4,2,Gabriel Pereira,Male
+121,GP,F,15,U,GT3,T,1,2,at_home,services,course,mother,1,2,0,no,no,no,no,no,yes,yes,no,3,2,3,1,2,1,0,14,14,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+122,GP,M,15,U,GT3,T,2,2,services,services,home,father,1,4,0,no,yes,no,yes,yes,yes,yes,no,5,5,4,1,2,5,6,14,13,13,Pass,Good,0,6-10,>10 hours,3,3,Gabriel Pereira,Male
+123,GP,F,16,U,LE3,T,2,4,other,health,course,father,2,2,0,no,yes,no,yes,yes,yes,yes,yes,4,2,2,1,2,5,2,14,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+124,GP,M,16,U,GT3,T,4,4,health,other,course,mother,1,1,0,no,yes,no,yes,yes,yes,yes,no,3,4,4,1,4,5,4,12,13,13,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+125,GP,F,16,U,GT3,T,2,2,other,other,home,mother,1,2,0,no,no,no,no,yes,yes,yes,yes,5,4,4,1,1,5,0,12,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+126,GP,M,15,U,GT3,T,3,4,services,services,home,father,1,1,0,yes,no,no,no,yes,yes,yes,no,5,5,5,3,2,5,2,9,9,9,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Male
+127,GP,F,15,U,LE3,A,3,4,other,other,home,mother,1,2,0,yes,no,no,yes,yes,yes,yes,yes,5,3,2,1,1,1,0,10,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+128,GP,F,19,U,GT3,T,0,1,at_home,other,course,other,1,2,2,no,yes,no,no,no,no,no,no,3,4,2,1,1,5,0,9,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+129,GP,M,16,R,GT3,T,4,4,teacher,teacher,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,3,5,5,2,5,4,8,14,14,15,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Male
+130,GP,M,16,U,GT3,T,2,3,other,other,course,mother,2,3,0,no,yes,no,no,no,yes,yes,yes,3,2,3,2,2,1,4,13,12,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Male
+131,GP,F,15,R,GT3,T,3,4,services,teacher,course,father,2,3,0,no,yes,no,no,yes,yes,yes,yes,4,2,2,2,2,5,0,10,11,12,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+132,GP,F,18,U,GT3,T,2,1,services,other,reputation,mother,1,2,3,no,yes,no,yes,yes,no,yes,yes,5,4,5,1,3,5,10,10,9,8,Fail,Fail,1,6-10,2-5 hours,1,3,Gabriel Pereira,Female
+133,GP,F,17,U,LE3,A,2,1,other,other,course,mother,3,1,0,no,yes,no,no,yes,yes,yes,no,3,2,2,1,2,5,8,11,10,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Female
+134,GP,F,15,U,GT3,T,1,1,at_home,other,course,mother,3,1,0,no,yes,no,yes,no,yes,yes,yes,4,3,3,1,2,4,6,11,12,13,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Female
+135,GP,F,17,U,LE3,T,2,2,other,other,course,father,1,1,0,no,yes,no,no,yes,yes,yes,yes,3,4,4,1,3,5,2,13,12,12,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Female
+136,GP,F,16,U,GT3,A,3,4,services,other,course,father,1,1,0,no,no,no,no,yes,yes,yes,no,3,2,1,1,4,5,12,15,13,14,Pass,Very Good,0,11+,<2 hours,4,4,Gabriel Pereira,Female
+137,GP,M,16,U,GT3,T,2,1,at_home,other,course,mother,4,1,0,no,no,no,no,yes,yes,no,no,3,2,1,1,1,2,4,9,9,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+138,GP,F,16,U,GT3,A,2,2,other,other,home,mother,1,1,1,no,no,no,no,yes,yes,no,no,5,3,4,1,1,5,12,13,11,11,Pass,Sufficient,0,11+,<2 hours,2,4,Gabriel Pereira,Female
+139,GP,M,15,R,GT3,T,3,4,at_home,teacher,course,mother,4,2,0,no,yes,no,no,yes,yes,no,yes,5,3,3,1,1,5,2,12,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+140,GP,F,15,U,GT3,T,4,4,services,at_home,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,3,3,1,1,5,4,13,14,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+141,GP,M,17,R,GT3,T,3,4,at_home,other,course,mother,3,2,0,no,no,no,no,yes,yes,no,no,5,4,5,2,4,5,2,10,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+142,GP,F,16,R,GT3,T,1,1,at_home,other,course,mother,4,2,0,no,yes,no,no,yes,yes,no,no,5,1,3,1,1,3,0,14,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+143,GP,M,18,U,LE3,T,3,1,services,services,course,mother,2,1,0,no,no,no,yes,yes,yes,yes,yes,3,3,4,4,5,4,2,11,11,12,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+144,GP,F,18,U,GT3,A,3,2,other,services,course,other,1,3,0,no,yes,no,yes,no,yes,yes,yes,4,3,3,5,1,5,10,12,11,11,Pass,Sufficient,0,6-10,5-10 hours,2,3,Gabriel Pereira,Female
+145,GP,F,16,R,GT3,T,1,1,other,services,reputation,mother,2,1,0,no,yes,no,yes,yes,yes,no,yes,3,3,3,1,2,1,8,12,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Female
+146,GP,F,16,U,GT3,A,3,3,other,other,course,other,2,1,0,no,yes,no,yes,no,yes,yes,yes,4,3,2,1,1,5,4,9,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+147,GP,M,16,U,LE3,T,1,1,services,other,course,mother,1,2,2,no,no,no,no,yes,yes,no,yes,4,4,4,1,3,5,0,10,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+148,GP,F,15,U,GT3,T,4,4,teacher,teacher,course,mother,2,1,0,no,no,no,yes,yes,yes,yes,no,4,3,2,1,1,5,6,13,14,14,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Female
+149,GP,F,15,R,GT3,T,1,1,other,other,course,mother,3,1,1,no,no,no,yes,yes,yes,yes,yes,5,5,5,1,1,1,2,8,9,9,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Female
+150,GP,M,15,U,GT3,T,4,3,teacher,services,course,father,2,4,0,yes,yes,no,no,yes,yes,yes,no,2,2,2,1,1,3,6,9,11,11,Pass,Sufficient,0,6-10,>10 hours,2,3,Gabriel Pereira,Male
+151,GP,F,15,U,GT3,A,3,3,services,services,home,mother,1,2,0,no,no,no,no,no,yes,no,yes,1,3,2,2,3,1,24,9,8,9,Fail,Fail,1,11+,2-5 hours,1,4,Gabriel Pereira,Female
+152,GP,M,16,U,GT3,T,4,4,services,services,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,3,5,0,15,13,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Male
+153,GP,M,16,U,LE3,T,2,2,services,services,reputation,father,2,1,0,no,yes,no,yes,yes,yes,yes,no,2,3,3,2,2,2,4,12,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+154,GP,F,15,U,GT3,T,4,4,teacher,services,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,4,2,2,1,1,5,2,13,13,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Female
+155,GP,F,16,U,LE3,T,1,1,at_home,at_home,course,mother,1,1,0,no,no,no,no,yes,yes,yes,no,3,4,4,3,3,1,4,10,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+156,GP,M,17,U,GT3,T,2,1,other,other,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,5,4,5,1,2,5,22,9,7,6,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Male
+157,GP,F,15,U,GT3,T,1,1,other,services,course,father,1,2,0,no,yes,no,no,yes,yes,yes,no,4,4,2,1,2,5,0,12,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+158,GP,F,15,U,LE3,A,2,1,at_home,other,home,mother,2,1,0,no,yes,no,yes,yes,no,yes,yes,4,4,2,1,1,5,0,11,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Female
+159,GP,F,15,U,GT3,T,3,2,health,services,home,father,1,2,1,no,yes,no,no,yes,yes,yes,no,3,3,2,1,1,3,2,11,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+160,GP,F,15,U,GT3,T,1,2,at_home,other,course,mother,1,2,0,no,yes,no,no,no,yes,yes,no,4,3,2,1,1,5,6,13,12,13,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+161,GP,F,15,U,GT3,T,1,2,at_home,services,course,father,1,2,0,no,no,no,no,no,yes,no,yes,2,3,4,2,4,1,6,11,11,11,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Female
+162,GP,M,16,U,GT3,T,4,4,teacher,teacher,course,mother,1,1,0,no,yes,no,no,yes,no,yes,yes,3,3,2,2,1,5,16,9,9,8,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Male
+163,GP,M,15,U,LE3,A,2,1,services,other,course,mother,4,1,0,no,no,no,no,yes,yes,yes,no,4,5,5,2,5,5,0,12,11,11,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+164,GP,M,18,U,LE3,T,1,1,other,other,course,mother,1,1,2,no,no,no,no,yes,no,yes,yes,2,3,5,2,5,4,0,11,9,0,Fail,Fail,1,0,<2 hours,1,1,Gabriel Pereira,Male
+165,GP,M,16,U,LE3,T,2,1,at_home,other,course,mother,1,1,1,no,no,no,yes,yes,yes,no,yes,4,4,4,3,5,5,6,9,10,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+166,GP,F,15,R,GT3,T,3,3,services,services,reputation,other,2,3,0,no,yes,yes,yes,yes,yes,yes,yes,4,2,1,2,3,3,2,13,13,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Female
+167,GP,M,19,U,GT3,T,3,2,services,at_home,home,mother,1,1,0,no,yes,no,no,yes,no,yes,yes,4,5,4,1,1,4,6,11,9,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+168,GP,F,17,U,GT3,T,4,4,other,teacher,course,mother,1,1,0,yes,yes,no,no,yes,yes,no,yes,4,2,1,1,1,4,0,13,13,13,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Female
+169,GP,M,15,R,GT3,T,2,3,at_home,services,course,mother,1,2,0,yes,no,yes,yes,yes,yes,no,no,4,4,4,1,1,1,0,7,8,8,Fail,Fail,1,0,2-5 hours,1,1,Gabriel Pereira,Male
+170,GP,M,17,R,LE3,T,1,2,other,other,reputation,mother,1,1,3,no,no,no,no,yes,yes,no,no,2,2,2,3,3,5,14,9,8,10,Pass,Sufficient,0,11+,<2 hours,2,4,Gabriel Pereira,Male
+171,GP,F,18,R,GT3,T,1,1,at_home,other,course,mother,3,1,3,no,yes,no,yes,no,yes,no,no,5,2,5,1,5,4,6,11,10,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Female
+172,GP,M,16,R,GT3,T,2,2,at_home,other,course,mother,3,1,0,no,no,no,no,no,yes,no,no,4,2,2,1,2,3,4,12,10,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+173,GP,M,16,U,GT3,T,3,3,other,services,course,father,1,2,1,no,yes,no,no,yes,yes,yes,yes,4,5,5,4,4,5,0,10,10,1,Fail,Fail,1,0,2-5 hours,1,1,Gabriel Pereira,Male
+174,GP,M,16,U,LE3,T,1,2,health,services,course,mother,2,1,2,no,no,no,no,no,yes,yes,no,4,4,5,3,5,5,0,9,8,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+175,GP,M,17,R,LE3,T,2,1,at_home,other,course,mother,2,1,1,no,no,yes,yes,yes,no,yes,yes,3,3,2,2,2,5,8,8,8,9,Fail,Fail,1,6-10,<2 hours,1,3,Gabriel Pereira,Male
+176,GP,M,17,R,GT3,T,3,2,other,other,course,mother,2,2,2,yes,yes,no,no,yes,yes,yes,yes,4,4,4,1,4,3,4,7,6,8,Fail,Fail,1,1-5,2-5 hours,1,2,Gabriel Pereira,Male
+177,GP,M,15,U,LE3,T,1,2,other,other,course,mother,2,1,0,no,no,no,yes,yes,yes,no,no,4,4,4,2,4,5,2,8,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+178,GP,M,16,U,GT3,T,1,3,at_home,services,course,father,1,1,1,no,no,no,no,yes,no,yes,no,5,3,3,1,4,2,2,9,8,8,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Male
+179,GP,M,17,R,LE3,T,1,1,other,services,course,mother,4,2,0,no,no,no,yes,yes,no,no,yes,5,3,5,1,5,5,0,8,8,8,Fail,Fail,1,0,2-5 hours,1,1,Gabriel Pereira,Male
+180,GP,M,17,U,GT3,T,3,2,services,services,course,mother,2,1,3,no,yes,no,yes,no,no,no,no,4,5,2,1,1,2,10,8,7,8,Fail,Fail,1,6-10,<2 hours,1,3,Gabriel Pereira,Male
+181,GP,M,16,U,GT3,T,2,2,other,other,course,father,1,2,0,no,no,no,no,yes,no,yes,no,4,3,5,2,4,4,0,9,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+182,GP,F,16,U,GT3,T,4,2,health,services,home,father,1,2,0,no,no,no,no,yes,yes,yes,yes,4,2,3,1,1,3,0,17,17,18,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+183,GP,F,16,U,GT3,T,2,2,other,other,home,mother,1,2,0,no,yes,no,no,no,yes,yes,no,5,1,5,1,1,4,0,12,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+184,GP,F,16,U,GT3,T,4,4,health,health,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,4,2,1,1,3,0,16,16,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+185,GP,M,16,U,GT3,T,3,4,other,other,course,father,3,1,1,no,yes,no,yes,no,yes,yes,no,3,4,5,2,4,2,4,9,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+186,GP,M,16,U,GT3,T,1,0,other,other,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,yes,4,3,2,1,1,3,0,16,17,18,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+187,GP,M,17,U,LE3,T,4,4,teacher,other,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,4,4,1,3,5,0,11,9,10,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+188,GP,F,16,U,GT3,T,1,3,at_home,services,home,mother,1,2,0,no,no,no,yes,no,yes,yes,yes,4,3,5,1,1,3,0,14,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+189,GP,F,16,U,LE3,T,3,3,other,other,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,4,5,1,1,4,0,14,14,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+190,GP,M,17,U,LE3,T,4,3,teacher,other,course,mother,2,2,0,no,no,no,yes,yes,yes,yes,no,4,4,4,4,4,4,0,10,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+191,GP,F,16,U,GT3,T,2,2,services,other,reputation,mother,2,2,0,no,no,no,yes,no,yes,yes,no,3,4,4,1,4,5,0,13,12,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+192,GP,M,17,U,GT3,T,3,3,other,other,reputation,father,1,2,0,no,no,no,yes,no,yes,yes,no,4,3,4,1,4,4,4,11,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+193,GP,M,16,R,GT3,T,4,2,teacher,services,other,mother,1,1,0,no,yes,no,yes,yes,yes,yes,yes,4,3,3,3,4,3,8,10,9,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+194,GP,M,17,U,GT3,T,4,3,other,other,course,mother,1,2,0,no,yes,yes,yes,yes,yes,yes,yes,5,2,3,1,1,2,4,11,11,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Male
+195,GP,M,16,U,GT3,T,4,3,teacher,other,home,mother,1,2,0,no,yes,yes,yes,yes,yes,yes,no,3,4,3,2,3,3,4,11,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+196,GP,M,16,U,GT3,T,3,3,services,other,home,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,2,3,1,2,3,0,11,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+197,GP,F,17,U,GT3,T,2,4,services,services,reputation,father,1,2,0,no,yes,no,yes,yes,yes,no,no,5,4,2,2,3,5,0,17,18,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+198,GP,F,17,U,LE3,T,3,3,other,other,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,yes,5,3,3,2,3,1,32,14,13,14,Pass,Very Good,0,11+,2-5 hours,4,4,Gabriel Pereira,Female
+199,GP,F,16,U,GT3,T,3,2,other,other,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,1,2,2,1,2,1,8,14,15,16,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Female
+200,GP,M,17,U,GT3,T,3,3,services,services,other,mother,1,2,0,no,yes,no,yes,yes,yes,yes,yes,4,3,4,2,3,4,6,11,13,14,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Male
+201,GP,M,16,U,GT3,T,1,2,services,services,other,mother,1,1,0,no,yes,no,yes,yes,yes,yes,yes,3,3,3,1,2,3,0,10,9,11,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+202,GP,M,16,U,LE3,T,2,1,other,other,course,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,2,3,1,2,5,0,13,14,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+203,GP,F,17,U,GT3,A,3,3,health,other,reputation,mother,1,2,0,no,yes,no,no,no,yes,yes,yes,3,3,3,1,3,3,10,12,13,14,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Female
+204,GP,M,17,R,GT3,T,1,2,at_home,other,home,mother,1,2,0,no,no,no,no,yes,yes,no,no,3,1,3,1,5,3,6,9,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+205,GP,F,16,U,GT3,T,2,3,services,services,course,mother,1,2,0,no,no,no,no,yes,yes,yes,no,4,3,3,1,1,2,6,12,12,13,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+206,GP,F,17,U,GT3,T,1,1,at_home,services,course,mother,1,2,0,no,no,no,yes,yes,yes,yes,no,5,3,3,1,1,3,0,12,11,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+207,GP,M,17,U,GT3,T,1,2,at_home,services,other,other,2,2,0,no,no,no,yes,no,yes,yes,no,4,4,4,4,5,5,16,10,11,12,Pass,Good,0,11+,2-5 hours,3,4,Gabriel Pereira,Male
+208,GP,M,16,R,GT3,T,3,3,services,services,reputation,mother,1,1,0,no,yes,no,yes,yes,yes,yes,no,4,3,2,3,4,5,0,11,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+209,GP,M,16,U,GT3,T,2,3,other,other,home,father,2,1,0,no,no,no,no,yes,yes,yes,no,5,3,3,1,1,3,0,13,12,12,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+210,GP,F,17,U,LE3,T,2,4,services,services,course,father,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,3,2,1,1,5,8,14,15,16,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Female
+211,GP,M,17,U,GT3,T,4,4,services,teacher,home,mother,1,1,0,no,no,no,no,yes,yes,yes,no,5,2,3,1,2,5,4,13,13,14,Pass,Very Good,0,1-5,<2 hours,4,2,Gabriel Pereira,Male
+212,GP,M,16,R,LE3,T,3,3,teacher,other,home,father,3,1,0,no,yes,no,yes,yes,yes,yes,no,3,3,4,3,5,3,16,10,11,12,Pass,Good,0,11+,<2 hours,3,4,Gabriel Pereira,Male
+213,GP,F,17,U,GT3,T,4,4,services,teacher,home,mother,2,1,1,no,yes,no,no,yes,yes,yes,no,4,2,4,2,3,2,30,14,15,16,Pass,Excellent,0,11+,<2 hours,5,4,Gabriel Pereira,Female
+214,GP,F,16,U,LE3,T,4,4,teacher,teacher,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,5,2,1,2,3,0,11,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+215,GP,F,16,U,GT3,T,4,3,health,other,home,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,5,1,5,2,2,14,14,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+216,GP,F,16,U,GT3,T,2,3,other,other,reputation,mother,1,2,0,yes,yes,no,yes,yes,yes,no,no,4,4,3,1,3,4,4,11,12,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+217,GP,F,17,U,GT3,T,1,1,other,other,course,mother,1,2,0,no,yes,no,no,no,yes,no,no,4,4,4,1,3,1,0,14,15,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+218,GP,F,17,R,GT3,T,2,2,other,other,reputation,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,5,3,2,1,2,3,21,13,13,13,Pass,Good,0,11+,<2 hours,3,4,Gabriel Pereira,Female
+219,GP,F,16,R,GT3,T,2,2,services,services,reputation,mother,2,4,0,no,yes,no,yes,no,yes,yes,no,5,3,5,1,1,5,6,13,13,13,Pass,Good,0,6-10,>10 hours,3,3,Gabriel Pereira,Female
+220,GP,F,17,U,GT3,T,3,4,at_home,services,home,mother,1,3,1,no,yes,yes,no,yes,yes,yes,yes,4,4,3,3,4,5,14,8,9,8,Fail,Fail,1,11+,5-10 hours,1,4,Gabriel Pereira,Female
+221,GP,F,16,U,GT3,A,3,1,services,other,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,2,3,3,2,2,4,2,11,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+222,GP,F,16,U,GT3,T,4,3,teacher,other,other,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,1,3,2,1,1,1,4,14,15,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+223,GP,F,16,U,GT3,T,1,1,at_home,other,home,mother,2,1,0,no,yes,no,no,yes,yes,no,no,4,3,2,1,4,5,2,12,13,13,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Female
+224,GP,F,17,R,GT3,T,4,3,teacher,other,reputation,mother,2,3,0,no,yes,no,yes,yes,yes,yes,yes,4,4,2,1,1,4,0,11,12,12,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+225,GP,F,19,U,GT3,T,3,3,other,other,reputation,other,1,4,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,2,3,4,12,12,12,Pass,Good,0,1-5,>10 hours,3,2,Gabriel Pereira,Female
+226,GP,M,17,U,LE3,T,4,4,services,other,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,5,3,5,4,5,3,15,13,12,12,Pass,Good,0,11+,2-5 hours,3,4,Gabriel Pereira,Male
+227,GP,F,16,U,GT3,A,2,2,other,other,reputation,mother,1,2,0,yes,yes,no,no,yes,yes,yes,no,3,3,4,1,1,4,0,13,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+228,GP,M,18,U,GT3,T,2,2,services,other,home,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,4,4,2,4,5,10,12,11,11,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+229,GP,F,17,R,LE3,T,4,4,services,other,other,mother,1,1,0,no,yes,no,no,yes,yes,no,no,5,2,1,1,2,3,6,12,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Female
+230,GP,F,17,U,LE3,T,3,2,other,other,reputation,mother,2,2,0,no,no,no,no,yes,yes,yes,no,4,4,4,1,3,1,2,14,16,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+231,GP,F,17,U,GT3,T,4,3,other,other,reputation,mother,1,2,0,no,no,no,no,yes,yes,yes,yes,3,4,5,2,4,1,16,11,9,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+232,GP,M,18,U,LE3,T,3,3,services,health,home,father,1,2,0,no,yes,no,no,yes,yes,yes,no,3,2,4,2,4,4,10,10,10,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+233,GP,F,17,U,GT3,T,2,3,at_home,other,home,father,2,1,0,no,yes,no,no,yes,yes,no,no,3,3,3,1,4,3,4,12,13,13,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Female
+234,GP,F,17,U,GT3,T,2,2,at_home,at_home,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,1,4,0,12,12,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+235,GP,F,17,R,GT3,T,2,1,at_home,services,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,2,5,1,2,5,0,11,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+236,GP,F,17,U,GT3,T,1,1,at_home,other,reputation,mother,1,3,0,no,yes,no,yes,yes,yes,no,yes,4,3,4,1,1,5,12,12,12,12,Pass,Good,0,11+,5-10 hours,3,4,Gabriel Pereira,Female
+237,GP,F,16,U,GT3,T,2,3,services,teacher,other,mother,1,2,0,yes,no,no,no,yes,yes,yes,no,2,3,1,1,1,3,0,13,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+238,GP,M,18,U,GT3,T,2,2,other,other,home,mother,2,2,3,no,yes,yes,no,yes,yes,yes,no,3,3,3,5,5,4,9,10,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+239,GP,F,16,U,GT3,T,4,4,teacher,services,home,mother,1,3,0,no,yes,no,yes,no,yes,yes,no,5,3,2,1,1,5,4,15,16,16,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Female
+240,GP,F,18,R,GT3,T,3,1,other,other,reputation,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,3,3,1,1,4,4,8,8,8,Fail,Fail,1,1-5,2-5 hours,1,2,Gabriel Pereira,Female
+241,GP,F,17,U,GT3,T,3,2,other,other,course,mother,1,2,0,no,no,no,yes,no,yes,yes,no,5,3,4,1,3,3,2,17,18,17,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Female
+242,GP,M,17,U,LE3,T,2,3,services,services,reputation,father,1,2,0,no,yes,no,no,no,yes,yes,no,5,3,3,1,3,3,0,10,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+243,GP,M,18,U,LE3,T,2,1,at_home,other,course,mother,4,2,0,yes,yes,no,yes,yes,yes,yes,yes,4,3,2,4,5,3,2,9,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+244,GP,F,17,U,GT3,A,2,1,other,other,course,mother,2,3,0,no,no,no,yes,yes,yes,yes,yes,3,2,3,1,2,3,0,15,15,16,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Female
+245,GP,F,17,U,LE3,T,4,3,health,other,reputation,father,1,2,0,no,no,no,yes,yes,yes,yes,yes,3,2,3,1,2,3,0,14,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+246,GP,M,17,R,GT3,T,2,2,other,other,course,father,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,5,2,1,1,1,0,12,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+247,GP,M,17,U,GT3,T,4,4,teacher,teacher,reputation,mother,1,2,0,yes,yes,no,yes,yes,yes,yes,yes,4,5,5,1,3,2,0,13,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+248,GP,M,16,U,GT3,T,4,4,health,other,reputation,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,2,4,2,4,1,0,13,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+249,GP,M,16,U,LE3,T,1,1,other,other,home,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,3,4,2,1,1,5,2,9,9,9,Fail,Fail,1,1-5,2-5 hours,1,2,Gabriel Pereira,Male
+250,GP,M,16,U,GT3,T,3,2,at_home,other,reputation,mother,2,3,0,no,no,no,yes,yes,yes,yes,yes,5,3,3,1,3,2,0,12,12,12,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Male
+251,GP,M,17,U,LE3,T,2,2,other,other,home,father,1,2,0,no,no,no,yes,no,yes,yes,yes,4,4,2,5,5,4,0,16,16,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+252,GP,F,16,U,GT3,T,2,1,other,other,home,mother,1,1,0,no,no,no,no,yes,yes,yes,yes,4,5,2,1,1,5,4,9,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+253,GP,F,16,U,GT3,A,4,1,other,other,home,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,3,3,1,2,5,0,14,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+254,GP,F,18,U,LE3,A,2,4,services,other,course,mother,2,2,1,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,3,18,10,10,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+255,GP,F,18,U,LE3,T,2,2,at_home,services,course,mother,1,2,1,no,yes,no,no,no,yes,yes,yes,5,3,1,1,1,5,16,9,8,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+256,GP,F,18,U,GT3,T,3,3,other,other,course,mother,2,1,1,no,no,no,no,yes,no,yes,no,4,1,1,1,1,3,14,8,7,7,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Female
+257,GP,M,18,U,GT3,T,2,2,other,at_home,course,other,1,1,1,no,yes,no,yes,no,no,yes,yes,4,4,3,2,2,1,26,7,8,8,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Male
+258,GP,M,17,U,GT3,T,4,4,teacher,teacher,course,mother,1,1,0,no,yes,no,yes,no,yes,yes,no,4,2,1,1,2,5,6,10,8,9,Fail,Fail,1,6-10,<2 hours,1,3,Gabriel Pereira,Male
+259,GP,F,17,U,GT3,T,3,2,other,other,course,father,1,2,0,no,no,no,yes,yes,yes,no,no,5,4,2,1,1,3,4,14,14,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+260,GP,F,17,U,LE3,T,1,1,at_home,at_home,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,3,2,1,2,4,10,11,10,10,Pass,Sufficient,0,6-10,5-10 hours,2,3,Gabriel Pereira,Female
+261,GP,F,16,U,GT3,T,1,2,other,other,course,mother,1,1,0,no,no,no,no,yes,no,yes,no,5,3,5,1,2,5,4,12,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+262,GP,F,17,R,GT3,T,2,1,at_home,services,course,mother,3,2,0,no,no,no,yes,yes,yes,no,no,2,1,1,1,1,3,2,13,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+263,GP,F,17,R,LE3,A,1,4,other,other,course,other,4,1,1,no,yes,no,no,yes,yes,yes,no,5,5,4,1,1,5,14,9,9,8,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Female
+264,GP,M,18,U,GT3,T,2,2,other,services,reputation,father,1,2,0,no,no,no,no,yes,no,yes,no,5,5,4,3,5,2,16,8,7,8,Fail,Fail,1,11+,2-5 hours,1,4,Gabriel Pereira,Male
+265,GP,F,17,U,LE3,A,2,2,other,other,home,mother,1,1,1,no,yes,no,no,no,no,yes,no,3,1,2,1,1,1,8,11,9,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Female
+266,GP,F,17,R,LE3,T,1,1,at_home,other,course,mother,2,3,0,no,no,no,yes,yes,yes,yes,no,4,3,3,1,3,5,4,15,14,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+267,GP,F,17,U,LE3,A,4,2,teacher,other,course,mother,1,2,0,no,yes,no,yes,yes,yes,no,no,4,3,2,1,1,4,4,15,14,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+268,GP,M,17,U,LE3,T,4,3,health,other,course,mother,2,2,0,no,no,no,yes,yes,yes,yes,yes,2,5,5,1,4,5,8,15,15,15,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Male
+269,GP,M,17,R,LE3,A,4,4,teacher,other,course,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,3,3,3,2,3,4,0,12,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+270,GP,M,16,U,LE3,T,4,3,teacher,other,course,mother,1,1,0,no,no,no,yes,no,yes,yes,no,5,4,5,1,1,3,7,14,14,15,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Male
+271,GP,M,16,U,GT3,T,4,4,services,services,course,mother,1,1,0,no,no,yes,yes,yes,yes,yes,no,5,3,2,1,2,5,4,14,15,15,Pass,Very Good,0,1-5,<2 hours,4,2,Gabriel Pereira,Male
+272,GP,F,17,U,GT3,T,4,4,teacher,services,course,mother,1,2,0,no,yes,yes,no,yes,yes,yes,yes,5,3,1,1,4,5,2,11,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+273,GP,M,17,R,GT3,T,1,1,other,other,home,father,2,3,0,no,no,no,no,no,yes,yes,yes,4,3,3,1,1,1,2,13,14,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Male
+274,GP,F,17,U,GT3,T,3,3,services,other,home,mother,2,3,0,no,yes,no,no,yes,yes,yes,yes,4,2,2,2,3,5,10,11,11,11,Pass,Sufficient,0,6-10,5-10 hours,2,3,Gabriel Pereira,Female
+275,GP,F,17,U,GT3,T,1,1,at_home,other,course,mother,1,2,0,yes,no,no,no,no,yes,no,yes,4,3,2,1,1,4,10,10,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Female
+276,GP,F,18,U,GT3,T,2,1,other,other,course,other,2,3,0,no,yes,no,no,no,yes,yes,yes,4,4,4,1,1,3,10,12,10,11,Pass,Sufficient,0,6-10,5-10 hours,2,3,Gabriel Pereira,Female
+277,GP,M,16,U,GT3,T,2,1,other,other,course,mother,3,1,0,no,no,no,no,yes,yes,yes,no,4,3,3,1,1,4,7,15,16,16,Pass,Excellent,0,6-10,<2 hours,5,3,Gabriel Pereira,Male
+278,GP,F,17,U,GT3,T,1,1,other,services,course,father,1,2,0,no,yes,no,no,yes,yes,no,no,4,3,4,1,2,5,4,11,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+279,GP,M,17,U,GT3,T,2,3,other,other,course,father,2,1,0,no,no,no,no,yes,yes,yes,no,5,2,2,1,1,2,2,9,12,13,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+280,GP,M,22,U,GT3,T,3,1,services,services,other,mother,1,1,3,no,no,no,no,no,no,yes,yes,5,4,5,5,5,1,12,7,8,5,Fail,Fail,1,11+,<2 hours,1,4,Gabriel Pereira,Male
+281,GP,M,18,R,LE3,T,3,3,other,services,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,3,3,1,3,5,8,10,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+282,GP,M,16,U,GT3,T,0,2,other,other,other,mother,1,1,0,no,no,no,no,no,yes,yes,no,4,3,2,2,4,5,0,11,12,11,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+283,GP,M,18,U,GT3,T,3,2,services,other,course,mother,2,1,0,no,no,no,no,yes,no,yes,no,4,4,5,2,4,5,8,7,8,7,Fail,Fail,1,6-10,<2 hours,1,3,Gabriel Pereira,Male
+284,GP,M,16,U,GT3,T,3,3,at_home,other,reputation,other,3,2,1,yes,yes,no,no,no,yes,yes,no,5,3,3,1,3,2,4,9,11,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+285,GP,M,18,U,GT3,T,2,1,services,services,other,mother,1,1,2,no,no,no,no,no,no,yes,no,3,2,5,2,5,5,4,7,8,6,Fail,Fail,1,1-5,<2 hours,1,2,Gabriel Pereira,Male
+286,GP,M,16,R,GT3,T,2,1,other,other,course,mother,2,1,0,no,no,no,yes,no,yes,no,no,3,3,2,1,3,3,2,14,13,12,Pass,Good,0,1-5,<2 hours,3,2,Gabriel Pereira,Male
+287,GP,M,17,R,GT3,T,2,1,other,other,course,mother,1,1,0,no,no,no,no,no,yes,yes,no,4,4,2,2,4,5,0,12,12,13,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+288,GP,M,17,U,LE3,T,1,1,health,other,course,mother,2,1,1,no,yes,no,yes,yes,yes,yes,no,4,4,4,1,2,5,0,9,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+289,GP,F,18,U,LE3,A,2,1,other,other,course,mother,1,2,0,no,yes,no,no,no,yes,yes,yes,4,3,4,1,3,5,2,12,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+290,GP,F,17,U,LE3,T,4,2,teacher,services,reputation,mother,1,4,0,no,yes,no,yes,yes,yes,yes,no,4,2,3,1,1,4,2,14,15,17,Pass,Excellent,0,1-5,>10 hours,5,2,Gabriel Pereira,Female
+291,GP,F,19,U,GT3,T,2,2,services,services,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,5,0,10,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+292,GP,M,18,U,LE3,T,2,1,services,other,course,mother,3,2,1,no,no,no,yes,no,no,yes,no,4,4,5,4,4,5,4,11,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+293,GP,F,17,R,GT3,T,4,2,other,other,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,4,3,4,1,3,5,2,11,12,14,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+294,GP,F,18,U,LE3,T,1,1,other,at_home,home,mother,1,3,0,no,yes,no,no,no,yes,no,no,4,4,3,2,3,3,4,11,12,14,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+295,GP,F,18,R,GT3,T,2,2,other,other,home,mother,1,2,0,yes,no,no,no,yes,yes,no,no,3,2,3,1,1,5,4,11,11,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+296,GP,M,19,U,LE3,A,4,3,services,at_home,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,3,1,1,1,1,4,11,13,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Male
+297,GP,M,18,U,GT3,T,2,1,other,other,home,mother,1,2,0,no,no,no,yes,yes,yes,yes,no,5,2,4,1,2,4,2,16,16,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Male
+298,GP,M,17,R,GT3,T,2,2,other,services,other,mother,2,1,0,no,no,no,no,no,no,no,no,5,2,2,1,1,4,0,9,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+299,GP,F,17,U,LE3,T,2,2,services,services,course,father,1,4,0,no,no,no,yes,yes,yes,yes,yes,3,4,1,1,1,2,2,10,11,12,Pass,Good,0,1-5,>10 hours,3,2,Gabriel Pereira,Female
+300,GP,F,20,R,GT3,T,2,1,other,other,course,other,2,2,0,no,yes,yes,yes,yes,no,yes,yes,1,2,3,1,2,2,8,10,12,12,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+301,GP,F,18,U,GT3,T,4,3,services,other,home,father,1,2,0,no,yes,no,no,yes,yes,yes,yes,3,1,2,1,3,2,2,15,15,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+302,GP,M,18,U,GT3,T,4,3,teacher,other,course,mother,1,2,0,no,yes,no,no,no,yes,yes,no,4,3,2,1,1,3,2,10,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Male
+303,GP,M,18,R,GT3,T,3,2,other,other,course,mother,1,3,0,no,no,no,yes,no,yes,no,no,5,3,2,1,1,3,2,10,11,12,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Male
+304,GP,F,17,U,GT3,T,3,3,other,other,home,mother,1,3,0,no,no,no,yes,no,yes,no,no,3,2,3,1,1,4,2,15,12,13,Pass,Good,0,1-5,5-10 hours,3,2,Gabriel Pereira,Female
+305,GP,F,18,U,GT3,T,2,2,at_home,services,home,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,3,3,1,1,3,0,11,12,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+306,GP,M,17,U,GT3,T,2,2,other,other,home,father,2,1,0,no,no,no,no,yes,no,yes,no,4,4,4,2,3,4,8,8,8,9,Fail,Fail,1,6-10,<2 hours,1,3,Gabriel Pereira,Male
+307,GP,M,18,R,LE3,A,3,4,other,other,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,2,5,3,4,1,6,15,16,16,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Male
+308,GP,M,17,U,GT3,T,3,1,services,other,other,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,4,4,3,4,5,0,11,11,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Male
+309,GP,F,18,R,GT3,T,4,4,teacher,other,reputation,mother,2,2,0,no,no,no,yes,yes,yes,yes,no,4,3,4,2,2,4,8,10,11,12,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+310,GP,M,18,U,GT3,T,4,2,health,other,reputation,father,1,2,0,no,yes,no,yes,yes,yes,yes,yes,5,4,5,1,3,5,4,10,12,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Male
+311,GP,F,18,R,GT3,T,2,1,other,other,reputation,mother,2,2,0,no,yes,no,no,yes,no,yes,yes,4,3,5,1,2,3,12,8,9,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+312,GP,F,19,U,GT3,T,3,3,other,services,home,other,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,5,3,3,5,16,11,12,12,Pass,Good,0,11+,2-5 hours,3,4,Gabriel Pereira,Female
+313,GP,F,18,U,GT3,T,2,3,other,services,reputation,father,1,4,0,no,yes,no,yes,yes,yes,yes,yes,4,5,5,1,3,2,10,16,16,16,Pass,Excellent,0,6-10,>10 hours,5,3,Gabriel Pereira,Female
+314,GP,F,18,U,LE3,T,1,1,other,other,home,mother,2,2,0,no,yes,no,no,no,yes,no,no,4,4,3,1,1,3,2,13,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+315,GP,M,17,R,GT3,T,1,2,at_home,at_home,home,mother,1,2,0,no,yes,no,yes,no,yes,no,yes,3,5,2,2,2,1,2,16,17,18,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Male
+316,GP,F,18,U,GT3,T,2,1,other,other,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,2,5,1,2,1,8,14,14,15,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Female
+317,GP,F,17,U,GT3,T,2,4,at_home,health,reputation,mother,2,2,0,no,yes,no,no,yes,yes,yes,yes,4,3,3,1,1,1,6,15,16,16,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Female
+318,GP,F,17,U,LE3,T,2,2,services,other,course,mother,2,2,0,yes,yes,no,no,yes,yes,yes,yes,4,4,4,2,3,5,6,12,12,12,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+319,GP,F,18,R,GT3,A,3,2,other,services,home,mother,2,2,0,no,no,no,no,no,no,yes,yes,4,1,1,1,1,5,15,12,9,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Female
+320,GP,M,18,U,GT3,T,4,4,teacher,services,home,mother,2,1,0,no,no,no,yes,yes,yes,yes,no,3,2,4,1,4,3,6,11,12,12,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Male
+321,GP,F,18,U,GT3,T,4,4,health,health,reputation,father,1,2,1,yes,yes,no,yes,yes,yes,yes,yes,2,4,4,1,1,4,2,14,12,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+322,GP,F,17,U,GT3,T,2,2,other,services,reputation,father,3,3,0,no,yes,no,no,yes,yes,yes,yes,4,2,3,1,1,1,8,13,15,15,Pass,Very Good,0,6-10,5-10 hours,4,3,Gabriel Pereira,Female
+323,GP,F,19,R,GT3,T,3,2,services,services,reputation,father,1,2,1,yes,yes,no,no,yes,no,yes,no,3,3,3,4,3,3,0,9,8,10,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Female
+324,GP,M,18,U,LE3,T,4,3,teacher,services,course,mother,2,1,0,no,no,no,yes,yes,yes,yes,no,4,2,3,1,2,1,0,10,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+325,GP,M,18,U,GT3,T,1,2,at_home,other,home,other,2,1,0,no,no,no,no,no,no,yes,no,3,4,4,2,4,4,10,10,10,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+326,GP,M,17,U,LE3,A,4,1,services,other,home,mother,2,1,0,no,no,no,yes,yes,yes,yes,yes,4,5,4,2,4,5,22,11,11,10,Pass,Sufficient,0,11+,<2 hours,2,4,Gabriel Pereira,Male
+327,GP,M,17,U,LE3,A,3,2,teacher,services,home,mother,1,1,0,no,no,no,no,yes,yes,yes,no,4,4,4,3,4,3,18,13,13,13,Pass,Good,0,11+,<2 hours,3,4,Gabriel Pereira,Male
+328,GP,F,18,R,LE3,T,1,1,at_home,other,reputation,mother,2,4,0,no,yes,no,yes,yes,yes,no,no,5,2,2,1,1,3,2,17,17,18,Pass,Excellent,0,1-5,>10 hours,5,2,Gabriel Pereira,Female
+329,GP,F,18,U,GT3,T,1,1,other,other,home,mother,2,2,0,yes,no,no,yes,yes,yes,yes,no,5,4,4,1,1,4,0,12,13,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+330,GP,F,17,U,GT3,T,2,2,other,other,course,mother,1,2,0,no,yes,no,no,no,yes,yes,no,5,4,5,1,2,5,12,12,12,14,Pass,Very Good,0,11+,2-5 hours,4,4,Gabriel Pereira,Female
+331,GP,F,18,U,GT3,T,2,1,other,other,reputation,mother,2,2,0,no,no,no,yes,yes,yes,yes,yes,4,3,1,1,1,5,10,12,13,14,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Female
+332,GP,M,17,U,GT3,T,1,1,other,other,reputation,father,1,2,0,no,no,no,no,no,yes,yes,no,4,3,3,1,2,4,0,12,12,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+333,GP,F,18,U,GT3,T,2,2,at_home,at_home,other,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,2,2,0,18,18,18,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Female
+334,GP,F,17,U,GT3,T,1,1,services,teacher,reputation,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,3,0,13,13,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+335,GP,M,18,U,GT3,T,2,1,services,services,reputation,mother,1,3,0,no,no,no,yes,yes,yes,yes,no,4,2,4,1,3,2,0,14,15,15,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Male
+336,GP,M,18,U,LE3,A,4,4,teacher,teacher,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,4,3,1,1,2,0,17,17,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Male
+337,GP,M,18,U,GT3,T,4,2,teacher,other,home,mother,1,2,0,no,yes,no,yes,yes,yes,yes,yes,4,3,2,1,4,5,2,15,16,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Male
+338,GP,F,17,U,GT3,T,4,3,health,services,reputation,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,2,2,1,2,3,0,17,18,18,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Female
+339,GP,F,17,R,LE3,T,3,1,services,other,reputation,mother,2,4,0,no,yes,no,no,yes,yes,no,no,3,1,2,1,1,3,0,18,19,19,Pass,Excellent,0,0,>10 hours,5,1,Gabriel Pereira,Female
+340,GP,M,18,R,LE3,T,3,2,services,other,reputation,mother,2,3,0,no,yes,no,yes,yes,yes,yes,no,5,4,2,1,1,4,0,14,15,15,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Male
+341,GP,M,17,U,GT3,T,3,3,health,other,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,4,4,3,1,3,5,0,14,15,15,Pass,Very Good,0,0,<2 hours,4,1,Gabriel Pereira,Male
+342,GP,F,19,U,GT3,T,4,4,health,other,reputation,other,2,2,0,no,yes,no,yes,yes,yes,yes,no,2,3,4,2,3,2,2,14,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+343,GP,F,18,U,LE3,T,4,3,other,other,home,other,2,2,0,no,yes,no,no,yes,yes,yes,yes,4,4,5,1,2,2,0,13,14,14,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+344,GP,F,18,U,GT3,T,4,3,other,other,reputation,father,1,4,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,3,0,16,17,17,Pass,Excellent,0,0,>10 hours,5,1,Gabriel Pereira,Female
+345,GP,M,18,U,LE3,T,4,4,teacher,teacher,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,yes,1,4,2,2,2,1,0,18,18,17,Pass,Excellent,0,0,<2 hours,5,1,Gabriel Pereira,Male
+346,GP,F,18,U,LE3,A,4,4,health,other,home,mother,1,2,0,no,yes,yes,no,yes,yes,yes,yes,4,2,4,1,1,4,0,14,15,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+347,GP,M,17,U,LE3,T,4,4,other,teacher,home,father,2,1,0,no,no,no,no,yes,yes,yes,no,4,1,1,2,2,5,0,12,13,13,Pass,Good,0,0,<2 hours,3,1,Gabriel Pereira,Male
+348,GP,F,17,R,GT3,T,4,4,services,services,reputation,mother,2,3,0,no,yes,no,yes,yes,yes,yes,no,5,3,4,1,1,5,0,7,7,8,Fail,Fail,1,0,5-10 hours,1,1,Gabriel Pereira,Female
+349,GP,F,17,U,GT3,T,4,2,other,other,reputation,mother,2,3,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,1,3,0,16,16,16,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Female
+350,GP,F,17,U,GT3,T,3,2,health,health,reputation,father,1,4,0,no,yes,no,yes,no,yes,yes,no,5,2,2,1,2,5,0,18,18,18,Pass,Excellent,0,0,>10 hours,5,1,Gabriel Pereira,Female
+351,GP,M,19,R,LE3,T,2,1,at_home,services,course,mother,2,3,1,no,no,no,yes,yes,yes,yes,yes,4,3,1,1,1,5,0,9,10,11,Pass,Sufficient,0,0,5-10 hours,2,1,Gabriel Pereira,Male
+352,GP,M,20,U,GT3,A,3,2,services,other,course,other,1,1,2,no,no,no,yes,yes,yes,no,no,5,5,3,1,1,5,0,14,15,15,Pass,Very Good,0,0,<2 hours,4,1,Gabriel Pereira,Male
+353,GP,M,19,R,GT3,T,3,3,other,services,reputation,father,1,2,0,no,no,no,yes,yes,yes,no,yes,4,5,3,1,2,5,0,10,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Gabriel Pereira,Male
+354,GP,F,18,U,GT3,T,1,4,other,teacher,home,mother,1,2,0,yes,yes,no,no,no,yes,no,yes,3,4,4,1,2,5,2,10,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+355,GP,F,18,U,GT3,T,2,1,services,other,course,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,2,1,2,12,12,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+356,GP,F,17,U,GT3,T,2,3,other,other,course,father,2,2,0,no,no,no,yes,yes,yes,yes,yes,4,2,1,1,1,3,2,11,12,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+357,GP,F,17,R,GT3,T,4,4,teacher,teacher,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,4,4,4,1,1,5,2,15,16,17,Pass,Excellent,0,1-5,<2 hours,5,2,Gabriel Pereira,Female
+358,GP,F,18,U,GT3,T,4,3,other,other,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,3,4,1,1,5,2,14,15,17,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Female
+359,GP,F,18,U,LE3,T,4,3,health,services,course,mother,2,1,0,no,yes,no,no,yes,yes,yes,no,3,2,4,1,4,1,8,12,12,15,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Female
+360,GP,F,17,R,GT3,T,3,4,at_home,services,course,father,1,3,0,no,yes,no,yes,no,yes,yes,no,4,3,4,2,5,5,2,15,15,17,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Female
+361,GP,F,18,U,GT3,T,3,3,at_home,other,course,father,1,2,0,no,yes,no,no,yes,yes,yes,no,4,1,4,1,1,3,8,11,12,14,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Female
+362,GP,M,19,U,GT3,T,4,2,health,other,course,mother,2,2,0,no,yes,no,yes,yes,yes,yes,yes,5,4,4,1,1,1,9,11,10,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Gabriel Pereira,Male
+363,GP,F,18,U,GT3,T,4,4,teacher,other,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,4,4,3,3,5,0,12,11,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+364,GP,F,18,U,GT3,T,3,4,other,other,course,mother,1,1,0,no,yes,no,yes,yes,yes,yes,yes,5,4,4,1,1,1,4,11,12,14,Pass,Very Good,0,1-5,<2 hours,4,2,Gabriel Pereira,Female
+365,GP,F,17,U,GT3,T,4,4,health,health,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,5,3,4,1,2,5,2,14,15,17,Pass,Excellent,0,1-5,<2 hours,5,2,Gabriel Pereira,Female
+366,GP,F,17,U,GT3,A,4,3,services,services,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,5,2,2,1,2,5,14,15,14,17,Pass,Excellent,0,11+,2-5 hours,5,4,Gabriel Pereira,Female
+367,GP,F,17,U,LE3,A,3,3,services,other,home,mother,1,2,0,yes,yes,no,no,yes,yes,yes,no,5,3,3,1,1,5,0,12,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+368,GP,F,17,U,LE3,T,2,1,other,other,home,father,1,2,0,no,no,no,yes,yes,yes,yes,no,4,2,3,2,2,2,2,11,12,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Gabriel Pereira,Female
+369,GP,M,18,U,LE3,T,4,4,other,other,reputation,father,1,1,0,no,yes,no,no,yes,yes,yes,no,4,2,5,3,4,5,2,8,9,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+370,GP,F,19,U,GT3,T,1,1,other,other,course,other,3,3,0,no,no,no,yes,yes,no,no,yes,1,5,5,4,3,5,12,10,10,11,Pass,Sufficient,0,11+,5-10 hours,2,4,Gabriel Pereira,Female
+371,GP,F,19,U,LE3,A,1,1,other,other,course,other,3,2,2,no,yes,no,no,no,yes,yes,yes,5,3,4,1,1,4,2,8,8,9,Fail,Fail,1,1-5,2-5 hours,1,2,Gabriel Pereira,Female
+372,GP,F,18,U,GT3,T,2,2,other,other,course,mother,1,1,0,no,yes,no,yes,yes,yes,yes,yes,4,3,5,2,4,5,2,10,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+373,GP,F,17,U,GT3,T,2,2,other,other,course,mother,1,2,0,no,yes,no,no,yes,yes,no,yes,4,2,2,1,1,3,4,14,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+374,GP,F,17,R,LE3,T,2,2,services,services,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,3,3,2,2,2,3,0,11,11,10,Pass,Sufficient,0,0,5-10 hours,2,1,Gabriel Pereira,Female
+375,GP,F,17,U,GT3,T,3,1,services,services,course,father,1,3,0,no,yes,no,no,no,yes,yes,no,3,4,3,2,3,5,0,17,18,17,Pass,Excellent,0,0,5-10 hours,5,1,Gabriel Pereira,Female
+376,GP,F,17,U,LE3,T,0,2,at_home,at_home,home,father,2,3,0,no,no,no,no,yes,yes,yes,no,3,3,3,2,3,2,0,14,14,15,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+377,GP,F,18,U,GT3,T,1,1,other,other,home,mother,2,3,0,no,no,no,yes,yes,yes,yes,no,4,5,5,1,2,2,0,14,14,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+378,GP,M,18,U,GT3,T,4,4,other,other,course,mother,1,3,0,no,no,no,yes,yes,yes,yes,no,4,3,3,2,2,3,0,13,14,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Male
+379,GP,M,17,U,GT3,T,3,3,other,services,reputation,mother,1,1,0,no,no,no,yes,no,yes,yes,no,4,3,5,3,5,5,0,17,18,17,Pass,Excellent,0,0,<2 hours,5,1,Gabriel Pereira,Male
+380,GP,M,17,R,GT3,T,2,2,services,other,course,mother,4,1,0,no,yes,no,no,yes,yes,yes,no,4,4,5,5,5,4,2,11,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Male
+381,GP,F,17,U,GT3,T,4,4,teacher,services,course,mother,1,3,0,no,yes,no,yes,yes,yes,yes,no,5,4,4,1,3,4,0,13,12,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+382,GP,F,17,U,GT3,T,4,4,teacher,teacher,course,mother,2,3,0,no,yes,no,no,no,yes,yes,yes,4,3,3,1,2,4,4,15,14,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Female
+383,GP,F,17,U,GT3,T,3,3,at_home,other,course,mother,1,1,0,no,yes,yes,yes,yes,yes,yes,no,4,2,5,2,5,5,2,11,12,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+384,GP,M,18,U,LE3,T,2,2,other,other,course,mother,1,4,0,no,yes,yes,yes,yes,yes,yes,no,4,5,5,2,4,5,0,11,11,12,Pass,Good,0,0,>10 hours,3,1,Gabriel Pereira,Male
+385,GP,M,19,R,GT3,T,3,2,at_home,services,home,other,1,1,0,no,yes,no,no,no,yes,no,yes,5,3,4,2,2,5,0,11,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Gabriel Pereira,Male
+386,GP,F,18,U,GT3,T,2,2,at_home,other,course,mother,4,2,0,no,no,no,yes,yes,yes,no,yes,4,2,5,1,1,2,2,10,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Gabriel Pereira,Female
+387,GP,F,17,R,GT3,T,2,4,at_home,other,course,father,1,3,0,no,yes,no,no,yes,yes,yes,yes,4,4,3,1,1,5,0,15,15,15,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+388,GP,M,18,U,GT3,T,2,2,other,other,reputation,mother,1,1,0,no,no,no,no,no,yes,yes,no,5,4,2,1,2,5,6,15,14,15,Pass,Very Good,0,6-10,<2 hours,4,3,Gabriel Pereira,Male
+389,GP,F,18,U,GT3,T,3,3,services,services,home,mother,1,2,0,no,no,no,yes,yes,yes,yes,no,5,3,4,1,1,4,8,10,11,12,Pass,Good,0,6-10,2-5 hours,3,3,Gabriel Pereira,Female
+390,GP,F,18,U,LE3,T,2,2,other,other,home,other,1,2,0,no,no,no,yes,no,yes,yes,yes,4,3,3,1,1,2,0,10,9,12,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Female
+391,GP,F,18,R,GT3,T,2,2,at_home,other,course,mother,2,4,0,no,no,no,yes,yes,yes,no,no,4,4,4,1,1,4,6,14,13,14,Pass,Very Good,0,6-10,>10 hours,4,3,Gabriel Pereira,Female
+392,GP,F,17,U,GT3,T,3,4,services,other,course,mother,1,3,0,no,no,no,no,yes,yes,yes,no,4,4,5,1,3,5,8,11,13,14,Pass,Very Good,0,6-10,5-10 hours,4,3,Gabriel Pereira,Female
+393,GP,F,17,U,GT3,T,3,2,other,other,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,3,2,2,3,2,0,12,13,15,Pass,Very Good,0,0,2-5 hours,4,1,Gabriel Pereira,Female
+394,GP,F,18,U,LE3,T,3,3,services,services,home,mother,1,4,0,no,yes,no,no,yes,yes,yes,no,5,3,3,1,1,1,4,14,14,15,Pass,Very Good,0,1-5,>10 hours,4,2,Gabriel Pereira,Female
+395,GP,F,17,R,GT3,A,3,2,other,other,home,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,3,3,2,3,2,0,14,14,16,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+396,GP,M,18,U,GT3,T,4,4,teacher,services,home,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,2,2,2,0,12,12,13,Pass,Good,0,0,2-5 hours,3,1,Gabriel Pereira,Male
+397,GP,M,18,U,LE3,T,3,4,services,other,home,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,3,3,1,3,5,6,16,16,17,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Male
+398,GP,F,17,U,GT3,A,2,2,at_home,at_home,home,father,1,2,0,no,yes,no,no,yes,yes,yes,yes,3,3,1,1,2,4,18,10,12,14,Pass,Very Good,0,11+,2-5 hours,4,4,Gabriel Pereira,Female
+399,GP,F,18,U,GT3,T,2,3,at_home,other,course,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,2,3,0,11,12,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Female
+400,GP,F,18,U,GT3,T,3,2,other,services,other,mother,1,3,0,no,no,no,no,yes,yes,yes,yes,5,4,3,2,3,1,4,14,16,17,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Female
+401,GP,M,18,R,GT3,T,4,3,teacher,services,course,mother,1,3,0,no,no,no,no,yes,yes,yes,yes,5,3,2,1,2,4,4,15,14,17,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Male
+402,GP,M,18,U,GT3,T,4,3,teacher,other,course,mother,1,3,0,no,yes,no,no,yes,yes,yes,yes,5,4,5,2,3,5,0,14,13,14,Pass,Very Good,0,0,5-10 hours,4,1,Gabriel Pereira,Male
+403,GP,F,17,U,GT3,T,4,3,health,other,reputation,mother,1,3,0,no,yes,no,yes,yes,yes,yes,yes,4,4,3,1,3,4,0,11,12,13,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+404,GP,F,17,U,GT3,T,2,1,services,other,course,mother,2,2,0,no,yes,no,yes,yes,yes,yes,yes,4,3,4,2,2,1,10,12,15,15,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Female
+405,GP,F,17,U,GT3,T,2,1,services,other,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,5,2,4,4,4,12,16,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Gabriel Pereira,Female
+406,GP,F,19,U,LE3,A,2,3,at_home,other,home,other,2,1,1,no,no,no,no,yes,no,yes,no,2,2,3,3,4,5,16,10,11,11,Pass,Sufficient,0,11+,<2 hours,2,4,Gabriel Pereira,Female
+407,GP,F,17,U,GT3,T,3,1,other,at_home,home,mother,1,1,1,no,yes,yes,no,yes,yes,yes,yes,4,1,2,1,1,3,6,10,13,13,Pass,Good,0,6-10,<2 hours,3,3,Gabriel Pereira,Female
+408,GP,F,21,U,LE3,T,4,4,other,other,reputation,other,1,3,2,no,no,yes,yes,yes,yes,yes,no,3,3,2,1,1,5,0,9,12,12,Pass,Good,0,0,5-10 hours,3,1,Gabriel Pereira,Female
+409,GP,M,18,U,LE3,T,2,2,services,services,reputation,mother,1,2,0,no,yes,no,yes,no,no,yes,no,4,4,4,1,3,3,11,9,11,12,Pass,Good,0,11+,2-5 hours,3,4,Gabriel Pereira,Male
+410,GP,M,18,U,LE3,A,3,4,other,other,reputation,other,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,3,5,1,4,2,9,13,14,15,Pass,Very Good,0,6-10,2-5 hours,4,3,Gabriel Pereira,Male
+411,GP,F,17,U,GT3,T,2,2,services,services,reputation,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,4,1,3,4,0,13,17,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+412,GP,M,17,U,LE3,A,4,4,health,other,reputation,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,4,2,1,2,4,2,12,15,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Gabriel Pereira,Male
+413,GP,F,18,U,LE3,T,4,2,teacher,other,course,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,4,2,2,1,1,3,0,14,17,17,Pass,Excellent,0,0,2-5 hours,5,1,Gabriel Pereira,Female
+414,GP,M,21,R,LE3,T,1,1,at_home,other,course,other,2,2,2,no,yes,no,yes,yes,no,yes,yes,5,3,3,5,2,4,21,9,10,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Gabriel Pereira,Male
+415,GP,F,20,R,GT3,T,1,1,other,other,reputation,other,2,3,0,no,no,no,no,yes,yes,yes,yes,3,2,2,1,3,3,8,11,15,15,Pass,Very Good,0,6-10,5-10 hours,4,3,Gabriel Pereira,Female
+416,GP,F,19,U,GT3,T,4,4,teacher,other,home,other,1,1,1,no,yes,no,no,yes,yes,yes,yes,3,2,5,4,4,5,5,9,10,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+417,GP,M,17,U,LE3,A,3,2,other,other,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,4,4,1,2,5,10,16,18,18,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Male
+418,GP,F,18,U,GT3,T,3,2,at_home,other,reputation,father,1,3,0,no,yes,no,no,yes,yes,yes,yes,4,3,4,1,2,2,5,14,17,17,Pass,Excellent,0,1-5,5-10 hours,5,2,Gabriel Pereira,Female
+419,GP,M,18,R,GT3,T,2,3,other,services,reputation,father,1,1,0,no,no,no,no,yes,yes,yes,no,3,1,3,4,5,4,13,13,14,14,Pass,Very Good,0,11+,<2 hours,4,4,Gabriel Pereira,Male
+420,GP,M,19,U,GT3,T,2,1,other,other,reputation,mother,1,1,0,no,no,no,no,yes,yes,yes,no,5,3,4,1,4,4,10,7,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Gabriel Pereira,Male
+421,GP,F,18,U,LE3,A,2,2,services,other,reputation,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,4,1,4,1,3,4,10,14,17,17,Pass,Excellent,0,6-10,2-5 hours,5,3,Gabriel Pereira,Female
+422,GP,F,20,U,GT3,T,1,0,other,other,reputation,mother,2,1,1,yes,no,no,no,yes,yes,yes,yes,5,3,1,1,1,5,5,8,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Gabriel Pereira,Female
+423,GP,F,18,U,GT3,T,3,2,services,other,home,mother,1,2,0,no,yes,no,yes,no,yes,yes,yes,3,1,2,1,2,1,4,10,13,13,Pass,Good,0,1-5,2-5 hours,3,2,Gabriel Pereira,Female
+424,MS,F,16,U,GT3,T,1,3,at_home,other,other,father,2,1,0,no,yes,no,no,yes,no,yes,yes,4,3,3,1,3,5,11,10,11,11,Pass,Sufficient,0,11+,<2 hours,2,4,Mousinho da Silveira,Female
+425,MS,F,16,R,GT3,T,2,2,other,other,course,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,4,4,1,1,5,0,12,12,12,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Female
+426,MS,F,15,R,GT3,T,1,1,at_home,services,other,mother,1,1,1,no,yes,no,no,yes,yes,no,yes,4,1,3,1,1,2,6,10,10,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Female
+427,MS,F,15,R,GT3,T,3,3,at_home,other,course,mother,2,1,0,no,yes,no,no,yes,yes,yes,no,5,4,4,2,3,5,4,10,10,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+428,MS,F,16,R,GT3,T,2,3,at_home,services,course,mother,2,2,0,no,no,no,no,yes,yes,no,no,4,5,2,1,2,5,0,16,17,17,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+429,MS,F,15,R,LE3,T,2,1,at_home,other,home,mother,2,1,0,no,no,no,no,yes,no,no,no,1,3,4,1,1,1,0,6,8,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+430,MS,M,16,R,LE3,A,4,4,at_home,other,home,mother,1,2,0,no,yes,no,no,yes,yes,no,no,5,3,2,1,3,2,5,10,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Male
+431,MS,M,16,U,GT3,A,1,2,other,other,other,mother,1,3,0,yes,no,no,no,yes,yes,yes,no,4,4,3,1,1,5,0,10,11,11,Pass,Sufficient,0,0,5-10 hours,2,1,Mousinho da Silveira,Male
+432,MS,F,17,R,GT3,T,3,2,at_home,other,course,father,1,2,1,no,no,no,no,yes,yes,no,yes,4,5,4,1,2,5,0,10,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+433,MS,F,17,R,GT3,T,1,1,other,other,other,father,1,1,1,no,yes,no,no,no,no,yes,no,5,4,4,2,2,5,0,6,6,7,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+434,MS,F,15,R,GT3,T,4,4,teacher,other,course,mother,2,1,0,no,no,no,no,yes,yes,yes,yes,1,5,1,3,5,5,0,13,14,14,Pass,Very Good,0,0,<2 hours,4,1,Mousinho da Silveira,Female
+435,MS,F,16,U,LE3,A,2,2,at_home,other,reputation,mother,2,4,0,no,no,no,yes,no,no,no,yes,1,2,1,1,1,1,4,10,9,11,Pass,Sufficient,0,1-5,>10 hours,2,2,Mousinho da Silveira,Female
+436,MS,F,15,R,LE3,T,1,1,at_home,services,reputation,father,2,2,0,no,yes,no,no,yes,yes,yes,no,5,4,3,1,2,4,0,10,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+437,MS,F,15,R,LE3,T,1,1,other,services,course,mother,2,1,1,no,yes,no,no,yes,yes,yes,yes,4,4,3,1,2,2,4,6,7,8,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Female
+438,MS,F,16,R,GT3,T,0,2,other,other,other,mother,2,1,0,no,yes,no,yes,yes,yes,no,no,3,2,3,1,2,2,0,12,11,12,Pass,Good,0,0,<2 hours,3,1,Mousinho da Silveira,Female
+439,MS,F,17,R,GT3,T,2,3,other,other,course,mother,2,1,0,no,yes,no,no,yes,yes,yes,no,5,5,5,1,3,3,2,10,11,12,Pass,Good,0,1-5,<2 hours,3,2,Mousinho da Silveira,Female
+440,MS,F,15,R,GT3,T,3,3,other,services,course,father,2,1,0,no,no,no,no,no,yes,yes,no,4,1,3,1,1,4,0,14,16,16,Pass,Excellent,0,0,<2 hours,5,1,Mousinho da Silveira,Female
+441,MS,M,16,U,GT3,T,1,1,at_home,services,home,mother,2,2,0,no,yes,no,yes,yes,yes,no,yes,5,4,5,4,5,3,0,7,0,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Male
+442,MS,M,17,U,GT3,T,1,1,other,other,home,mother,1,2,0,no,no,yes,no,no,yes,yes,no,4,4,3,2,4,5,4,8,9,9,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Male
+443,MS,M,15,R,LE3,T,4,1,health,services,reputation,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,4,1,2,2,0,12,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Male
+444,MS,M,15,R,LE3,T,4,1,health,services,reputation,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,4,1,2,2,7,7,9,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Male
+445,MS,M,16,R,GT3,T,3,4,other,health,other,mother,3,2,0,no,no,no,no,no,yes,no,no,3,4,5,1,2,5,4,9,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Male
+446,MS,M,15,R,GT3,T,1,1,other,other,course,mother,4,2,0,no,yes,no,yes,yes,yes,no,yes,5,4,5,2,4,4,8,7,9,9,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Male
+447,MS,M,15,U,LE3,T,3,3,at_home,at_home,reputation,father,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,1,5,0,11,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Male
+448,MS,M,17,R,GT3,T,2,1,other,other,other,mother,3,1,0,no,no,no,yes,yes,no,no,yes,5,5,5,5,5,3,8,8,10,9,Fail,Fail,1,6-10,<2 hours,1,3,Mousinho da Silveira,Male
+449,MS,F,16,R,GT3,T,4,4,teacher,teacher,course,mother,2,3,0,no,no,no,yes,yes,yes,yes,yes,4,2,2,1,1,4,6,16,16,17,Pass,Excellent,0,6-10,5-10 hours,5,3,Mousinho da Silveira,Female
+450,MS,F,15,R,GT3,T,1,2,other,services,course,mother,2,1,0,no,no,no,no,yes,yes,no,no,5,1,2,1,1,1,3,11,13,13,Pass,Good,0,1-5,<2 hours,3,2,Mousinho da Silveira,Female
+451,MS,F,16,R,GT3,T,2,3,other,services,course,mother,3,2,0,no,yes,no,no,yes,yes,yes,no,4,5,4,1,2,1,2,15,15,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Mousinho da Silveira,Female
+452,MS,M,16,R,GT3,T,1,2,other,other,course,father,2,2,0,no,no,no,no,yes,yes,no,no,4,3,3,1,1,5,0,10,11,11,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Male
+453,MS,F,16,R,GT3,T,2,2,other,other,course,mother,3,2,0,no,yes,no,no,yes,yes,yes,no,4,4,5,1,1,4,4,9,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+454,MS,F,16,U,GT3,T,1,2,other,services,course,mother,1,3,1,no,yes,no,no,yes,yes,no,no,1,3,2,1,2,4,0,10,8,8,Fail,Fail,1,0,5-10 hours,1,1,Mousinho da Silveira,Female
+455,MS,F,16,U,GT3,T,1,2,other,services,course,mother,1,3,1,no,yes,no,no,yes,yes,no,no,1,3,2,1,2,4,3,9,8,8,Fail,Fail,1,1-5,5-10 hours,1,2,Mousinho da Silveira,Female
+456,MS,F,15,U,GT3,T,2,1,at_home,other,home,mother,1,2,0,yes,yes,no,no,no,yes,yes,no,4,4,2,3,3,2,0,9,10,9,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+457,MS,F,16,U,GT3,T,1,1,at_home,other,course,father,1,2,0,no,yes,no,no,no,yes,no,yes,5,4,3,2,1,2,0,13,14,15,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+458,MS,M,17,R,LE3,T,1,2,at_home,services,reputation,mother,1,1,0,no,yes,no,yes,yes,yes,yes,no,5,5,5,5,5,3,4,10,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+459,MS,F,16,R,GT3,T,1,1,other,other,home,father,4,4,0,no,yes,no,no,no,yes,yes,no,4,3,2,1,1,1,0,13,10,13,Pass,Good,0,0,>10 hours,3,1,Mousinho da Silveira,Female
+460,MS,F,16,R,GT3,T,1,1,at_home,other,other,father,4,3,0,yes,yes,no,no,yes,yes,no,no,4,4,3,1,1,5,2,10,9,10,Pass,Sufficient,0,1-5,5-10 hours,2,2,Mousinho da Silveira,Female
+461,MS,F,15,R,GT3,T,1,1,at_home,other,home,father,2,2,0,no,yes,no,yes,yes,yes,yes,no,4,3,3,1,1,2,1,11,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+462,MS,F,16,R,GT3,T,1,1,at_home,other,other,mother,2,1,0,no,no,no,yes,yes,yes,yes,yes,4,2,2,4,3,2,0,13,12,14,Pass,Very Good,0,0,<2 hours,4,1,Mousinho da Silveira,Female
+463,MS,F,15,R,GT3,T,1,1,at_home,at_home,course,father,3,2,0,no,yes,no,no,yes,yes,no,no,4,2,1,1,2,2,0,13,14,14,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+464,MS,F,15,R,LE3,T,2,2,other,other,other,father,1,3,0,yes,yes,no,no,yes,yes,no,no,4,4,3,2,2,5,2,14,11,12,Pass,Good,0,1-5,5-10 hours,3,2,Mousinho da Silveira,Female
+465,MS,M,16,R,GT3,T,1,1,at_home,other,other,father,2,1,0,no,no,no,yes,yes,yes,no,no,3,4,4,3,4,5,6,11,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Male
+466,MS,F,18,U,GT3,T,1,2,other,other,course,father,1,2,1,no,yes,no,yes,yes,yes,yes,yes,3,4,4,2,3,5,9,9,8,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+467,MS,M,15,U,GT3,T,3,1,other,services,home,mother,2,1,0,no,yes,no,no,yes,yes,no,no,3,2,3,1,3,4,0,10,9,11,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Male
+468,MS,F,16,R,GT3,T,2,2,other,services,course,father,3,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,4,1,1,2,1,14,13,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Mousinho da Silveira,Female
+469,MS,M,15,U,GT3,T,2,2,health,other,reputation,mother,3,1,0,no,no,no,no,yes,yes,no,no,4,3,3,1,2,4,1,13,12,13,Pass,Good,0,1-5,<2 hours,3,2,Mousinho da Silveira,Male
+470,MS,M,16,U,GT3,T,4,4,other,teacher,course,father,1,2,0,no,yes,no,yes,yes,yes,no,yes,4,3,1,1,1,3,0,13,12,13,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Male
+471,MS,F,15,R,GT3,T,3,3,services,other,reputation,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,5,4,1,1,1,4,13,12,12,Pass,Good,0,1-5,2-5 hours,3,2,Mousinho da Silveira,Female
+472,MS,F,16,R,GT3,T,2,2,at_home,other,course,mother,2,2,1,no,yes,no,yes,no,yes,no,no,4,4,4,2,3,5,2,12,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Mousinho da Silveira,Female
+473,MS,F,16,R,LE3,T,2,2,other,other,home,father,3,1,0,no,yes,no,yes,yes,yes,no,yes,4,3,2,1,1,4,0,14,14,16,Pass,Excellent,0,0,<2 hours,5,1,Mousinho da Silveira,Female
+474,MS,M,16,U,LE3,T,2,1,at_home,services,course,mother,2,1,0,no,yes,no,yes,yes,yes,yes,no,2,4,3,2,3,4,4,10,8,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+475,MS,M,15,R,LE3,T,1,3,at_home,other,reputation,father,3,1,0,no,yes,no,yes,yes,yes,yes,no,4,2,4,3,5,3,2,10,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+476,MS,F,15,U,GT3,T,2,2,other,services,course,mother,2,3,0,no,yes,no,yes,yes,yes,no,no,5,3,2,1,1,4,0,12,13,14,Pass,Very Good,0,0,5-10 hours,4,1,Mousinho da Silveira,Female
+477,MS,F,16,R,LE3,T,2,1,other,other,home,mother,1,1,0,no,yes,no,no,yes,yes,yes,yes,5,4,3,1,1,5,2,10,8,8,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Female
+478,MS,M,15,U,GT3,T,3,3,services,services,course,father,2,1,0,no,yes,no,yes,no,yes,yes,no,4,3,3,2,4,3,11,12,10,11,Pass,Sufficient,0,11+,<2 hours,2,4,Mousinho da Silveira,Male
+479,MS,F,16,R,GT3,T,1,1,at_home,other,course,father,2,2,3,yes,yes,no,no,yes,yes,no,no,3,4,3,1,1,1,0,7,7,8,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+480,MS,F,17,U,GT3,T,2,2,other,at_home,course,mother,1,1,0,no,yes,no,yes,yes,no,no,no,4,5,3,1,1,5,4,9,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+481,MS,F,19,U,GT3,T,2,3,at_home,services,course,other,1,1,1,no,no,no,no,yes,no,yes,yes,4,4,4,1,1,2,0,9,9,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Female
+482,MS,F,17,R,GT3,T,2,1,at_home,other,course,mother,3,1,0,no,yes,no,yes,yes,no,no,yes,5,5,3,1,1,3,2,9,10,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+483,MS,F,15,R,LE3,T,1,1,at_home,other,course,mother,2,1,0,no,yes,no,no,yes,no,no,yes,5,2,1,1,3,4,0,9,10,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+484,MS,F,16,R,GT3,T,2,2,other,other,course,father,3,2,0,no,yes,no,no,yes,no,yes,no,3,4,5,1,2,1,1,9,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+485,MS,F,16,U,LE3,A,2,2,other,other,home,mother,1,1,0,no,yes,no,no,yes,no,no,no,4,3,4,1,2,1,6,7,7,8,Fail,Fail,1,6-10,<2 hours,1,3,Mousinho da Silveira,Female
+486,MS,F,17,R,GT3,T,2,2,at_home,other,course,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,4,3,5,1,2,4,0,11,10,11,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+487,MS,F,16,U,GT3,T,2,2,other,services,course,father,1,1,1,no,yes,yes,yes,no,yes,yes,no,4,4,3,1,4,3,1,9,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+488,MS,F,18,R,LE3,A,3,2,other,other,course,other,2,3,2,no,yes,no,no,no,no,no,yes,3,3,2,1,1,2,6,7,9,10,Pass,Sufficient,0,6-10,5-10 hours,2,3,Mousinho da Silveira,Female
+489,MS,F,19,U,GT3,T,1,1,at_home,services,course,mother,1,3,1,no,no,no,yes,yes,no,no,yes,5,3,1,1,1,3,6,7,9,9,Fail,Fail,1,6-10,5-10 hours,1,3,Mousinho da Silveira,Female
+490,MS,M,18,R,GT3,T,1,1,other,other,home,mother,2,1,1,no,no,no,yes,yes,no,yes,no,4,4,3,3,4,4,0,8,9,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Male
+491,MS,F,18,R,GT3,T,1,1,at_home,at_home,course,mother,2,1,1,no,no,no,no,no,no,yes,yes,3,2,3,1,1,2,4,9,11,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+492,MS,F,19,U,GT3,T,1,1,other,other,course,other,2,2,1,no,yes,no,no,yes,yes,yes,yes,1,1,4,4,1,1,12,7,8,9,Fail,Fail,1,11+,2-5 hours,1,4,Mousinho da Silveira,Female
+493,MS,F,16,R,GT3,A,2,2,health,other,course,mother,1,2,0,no,no,no,no,no,yes,no,yes,3,3,2,1,1,3,2,8,10,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+494,MS,F,17,U,GT3,T,0,1,other,at_home,course,father,2,1,0,no,no,no,yes,no,yes,no,no,2,4,4,3,5,5,5,9,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+495,MS,F,16,R,LE3,T,1,2,at_home,other,course,mother,1,2,0,no,no,no,yes,yes,no,yes,no,4,4,5,1,3,3,0,8,9,9,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+496,MS,F,16,U,GT3,T,3,3,other,other,reputation,mother,1,1,0,no,no,no,yes,yes,no,yes,yes,4,5,4,1,1,4,0,14,13,13,Pass,Good,0,0,<2 hours,3,1,Mousinho da Silveira,Female
+497,MS,F,16,R,LE3,T,1,1,services,services,home,mother,1,1,0,no,yes,no,yes,yes,yes,yes,yes,4,4,4,2,2,4,2,14,14,14,Pass,Very Good,0,1-5,<2 hours,4,2,Mousinho da Silveira,Female
+498,MS,M,17,U,GT3,T,3,3,services,at_home,course,mother,2,4,1,no,yes,yes,yes,yes,yes,no,no,5,4,5,3,4,5,0,10,11,10,Pass,Sufficient,0,0,>10 hours,2,1,Mousinho da Silveira,Male
+499,MS,F,16,U,GT3,T,2,1,other,services,course,mother,1,2,0,no,yes,no,yes,yes,yes,yes,no,5,3,3,1,1,1,0,14,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+500,MS,F,16,U,GT3,T,2,2,services,other,course,mother,1,1,0,no,yes,yes,yes,yes,yes,no,yes,4,2,5,1,2,5,0,17,16,16,Pass,Excellent,0,0,<2 hours,5,1,Mousinho da Silveira,Female
+501,MS,M,17,U,GT3,T,1,2,other,other,course,father,1,1,1,no,yes,no,yes,yes,no,yes,yes,5,3,5,5,5,1,12,6,7,7,Fail,Fail,1,11+,<2 hours,1,4,Mousinho da Silveira,Male
+502,MS,M,16,U,LE3,T,4,3,other,other,course,father,1,1,0,no,no,no,yes,yes,yes,yes,no,4,2,5,1,5,5,8,14,12,13,Pass,Good,0,6-10,<2 hours,3,3,Mousinho da Silveira,Male
+503,MS,M,17,R,LE3,T,2,2,services,services,other,mother,3,4,1,no,yes,no,no,yes,yes,no,no,1,3,5,3,5,3,2,10,8,9,Fail,Fail,1,1-5,>10 hours,1,2,Mousinho da Silveira,Male
+504,MS,F,16,U,GT3,T,1,1,other,other,course,other,1,4,0,yes,yes,no,yes,yes,yes,yes,no,2,2,1,1,1,5,0,14,14,14,Pass,Very Good,0,0,>10 hours,4,1,Mousinho da Silveira,Female
+505,MS,F,19,U,LE3,T,2,2,other,other,home,mother,1,3,0,no,no,no,no,yes,yes,yes,yes,5,4,5,1,1,1,0,12,13,13,Pass,Good,0,0,5-10 hours,3,1,Mousinho da Silveira,Female
+506,MS,F,17,R,GT3,T,1,1,at_home,other,reputation,mother,2,1,0,no,yes,no,yes,no,yes,yes,yes,4,4,5,1,2,5,0,11,11,11,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Female
+507,MS,F,20,U,GT3,T,3,3,at_home,services,other,mother,2,2,1,no,no,no,yes,yes,yes,yes,yes,3,3,4,2,4,3,8,11,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Mousinho da Silveira,Female
+508,MS,F,17,U,LE3,T,1,1,other,services,course,father,1,3,0,no,yes,no,no,yes,yes,no,yes,4,3,3,1,1,3,0,11,11,10,Pass,Sufficient,0,0,5-10 hours,2,1,Mousinho da Silveira,Female
+509,MS,M,17,R,GT3,T,2,2,other,other,course,mother,3,1,1,no,yes,no,no,no,yes,yes,no,4,4,5,1,2,5,0,10,9,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+510,MS,F,16,R,LE3,T,1,1,at_home,other,course,father,3,2,0,no,yes,no,no,yes,yes,no,no,5,3,2,1,1,1,0,16,17,18,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+511,MS,F,17,R,GT3,T,2,2,other,other,reputation,mother,2,2,0,no,yes,no,yes,yes,yes,no,no,5,3,2,1,1,1,0,15,17,17,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+512,MS,F,17,U,GT3,A,1,0,other,other,other,mother,2,2,0,no,no,no,no,yes,yes,yes,yes,4,4,5,1,1,4,1,11,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+513,MS,F,18,R,GT3,T,1,1,at_home,other,other,mother,1,2,1,no,yes,no,no,yes,yes,yes,yes,4,3,2,1,1,5,9,7,7,7,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+514,MS,F,16,U,GT3,T,3,1,other,other,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,3,1,3,1,3,1,0,8,6,8,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+515,MS,F,16,U,GT3,T,3,2,services,at_home,course,mother,1,1,0,no,no,no,no,yes,yes,yes,no,3,1,3,1,4,3,2,7,6,7,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Female
+516,MS,F,18,U,LE3,T,1,1,other,at_home,reputation,mother,2,2,0,yes,no,no,no,yes,yes,no,no,2,3,5,1,4,3,8,9,8,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Mousinho da Silveira,Female
+517,MS,F,16,R,GT3,T,4,4,health,teacher,reputation,father,1,2,0,no,no,no,yes,no,yes,yes,yes,4,3,3,2,3,2,0,14,16,16,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+518,MS,F,16,R,LE3,T,1,2,other,other,reputation,mother,2,1,0,no,no,no,yes,yes,yes,yes,no,5,4,5,1,4,2,0,14,14,15,Pass,Very Good,0,0,<2 hours,4,1,Mousinho da Silveira,Female
+519,MS,F,18,U,GT3,A,2,4,other,services,reputation,father,1,2,1,no,yes,no,no,yes,yes,yes,no,2,3,2,1,3,1,8,8,5,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+520,MS,M,16,R,GT3,T,2,1,other,services,reputation,mother,2,2,0,no,no,no,yes,yes,yes,yes,no,5,2,1,1,1,2,0,8,7,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Male
+521,MS,F,16,U,LE3,T,1,1,at_home,other,other,mother,3,2,0,no,yes,no,no,yes,yes,yes,no,4,3,2,1,3,5,6,6,8,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+522,MS,F,16,R,GT3,T,2,3,at_home,services,other,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,3,3,3,1,1,2,0,8,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+523,MS,F,16,U,GT3,T,4,4,health,health,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,yes,4,3,4,1,2,3,4,8,8,8,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+524,MS,M,18,U,LE3,T,4,4,at_home,health,home,mother,1,4,0,no,yes,no,yes,yes,no,yes,yes,5,5,5,5,5,5,2,5,6,6,Fail,Fail,1,1-5,>10 hours,1,2,Mousinho da Silveira,Male
+525,MS,F,16,R,LE3,T,3,4,at_home,other,other,mother,3,2,0,no,yes,no,no,no,yes,no,no,4,2,1,1,1,2,2,7,9,8,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+526,MS,M,17,U,LE3,T,4,4,other,services,home,mother,1,3,0,no,yes,no,no,yes,yes,yes,no,4,4,3,1,2,5,0,15,14,16,Pass,Excellent,0,0,5-10 hours,5,1,Mousinho da Silveira,Male
+527,MS,F,17,R,GT3,T,4,1,other,other,other,mother,1,1,0,no,no,no,no,yes,yes,yes,yes,4,2,3,1,2,5,1,13,14,14,Pass,Very Good,0,1-5,<2 hours,4,2,Mousinho da Silveira,Female
+528,MS,M,16,U,LE3,T,2,2,services,services,other,mother,4,3,0,no,no,no,no,yes,yes,no,no,5,1,3,2,2,3,0,10,9,10,Pass,Sufficient,0,0,5-10 hours,2,1,Mousinho da Silveira,Male
+529,MS,F,17,R,GT3,T,2,2,at_home,other,other,mother,1,1,0,no,yes,yes,no,yes,yes,yes,no,5,1,3,1,2,5,5,9,9,9,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Female
+530,MS,F,16,U,LE3,T,4,4,services,services,other,father,2,1,0,no,yes,no,no,yes,yes,no,no,5,1,3,1,2,5,1,11,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+531,MS,M,17,U,GT3,T,3,3,services,services,home,mother,1,1,0,no,yes,no,yes,yes,yes,yes,no,4,1,4,5,5,3,8,7,10,9,Fail,Fail,1,6-10,<2 hours,1,3,Mousinho da Silveira,Male
+532,MS,M,17,U,GT3,T,1,1,at_home,services,other,mother,3,2,0,no,no,no,no,yes,yes,yes,yes,5,1,3,3,3,1,0,10,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Male
+533,MS,M,16,U,GT3,T,2,1,health,services,other,mother,2,2,0,no,no,no,no,no,yes,yes,yes,4,2,2,1,4,5,2,9,7,8,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Male
+534,MS,F,16,U,LE3,T,2,1,other,services,other,mother,1,2,0,no,no,no,no,yes,yes,yes,yes,3,2,2,1,1,3,0,14,15,16,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+535,MS,M,16,U,LE3,T,4,4,teacher,health,other,father,1,1,0,no,yes,no,no,yes,yes,yes,no,4,1,2,2,5,5,0,11,12,12,Pass,Good,0,0,<2 hours,3,1,Mousinho da Silveira,Male
+536,MS,M,15,R,GT3,T,1,2,other,services,course,mother,3,2,0,no,yes,no,yes,yes,yes,no,no,5,5,5,1,3,5,11,9,11,10,Pass,Sufficient,0,11+,2-5 hours,2,4,Mousinho da Silveira,Male
+537,MS,M,15,U,LE3,A,2,2,other,other,reputation,mother,3,4,0,no,yes,no,yes,yes,yes,no,no,5,4,5,2,3,5,8,13,14,14,Pass,Very Good,0,6-10,>10 hours,4,3,Mousinho da Silveira,Male
+538,MS,M,15,U,LE3,A,2,1,services,services,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,4,3,3,1,2,5,11,12,13,12,Pass,Good,0,11+,<2 hours,3,4,Mousinho da Silveira,Male
+539,MS,F,16,R,LE3,T,2,2,other,other,course,mother,1,3,0,no,yes,no,no,no,yes,no,yes,4,3,3,2,2,5,2,11,11,11,Pass,Sufficient,0,1-5,5-10 hours,2,2,Mousinho da Silveira,Female
+540,MS,F,16,U,LE3,T,4,1,other,other,home,mother,2,2,0,no,yes,no,yes,yes,yes,yes,no,1,2,4,2,2,1,8,9,10,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Mousinho da Silveira,Female
+541,MS,F,17,U,GT3,T,3,2,at_home,other,home,mother,2,1,0,no,no,no,no,yes,yes,no,yes,4,3,3,2,2,1,5,9,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+542,MS,F,17,R,GT3,T,2,2,other,other,other,mother,2,2,0,yes,no,yes,no,yes,yes,no,no,5,1,3,1,1,5,0,11,9,11,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+543,MS,F,16,U,GT3,T,4,4,teacher,services,course,mother,2,3,0,no,yes,no,no,yes,yes,yes,yes,5,3,5,1,4,5,1,10,11,12,Pass,Good,0,1-5,5-10 hours,3,2,Mousinho da Silveira,Female
+544,MS,M,17,R,GT3,T,4,4,health,other,course,father,3,1,3,no,no,no,yes,yes,yes,yes,yes,3,3,3,1,3,5,2,9,9,8,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Male
+545,MS,M,17,R,LE3,T,1,3,other,other,course,father,2,1,0,no,no,no,yes,yes,yes,no,yes,5,1,2,3,3,5,2,12,11,12,Pass,Good,0,1-5,<2 hours,3,2,Mousinho da Silveira,Male
+546,MS,M,17,U,GT3,T,3,4,services,other,other,mother,1,2,1,no,yes,no,yes,no,yes,yes,yes,5,4,4,3,4,5,8,8,9,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Male
+547,MS,F,17,U,GT3,T,4,4,health,health,course,father,1,2,0,no,yes,no,no,yes,yes,yes,no,5,2,5,1,1,5,0,13,15,16,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+548,MS,M,16,R,LE3,T,4,1,other,at_home,other,father,1,1,0,no,no,no,no,yes,yes,yes,no,4,1,2,2,1,2,0,10,11,11,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Male
+549,MS,F,17,U,GT3,A,1,1,at_home,at_home,other,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,4,5,5,1,2,3,2,11,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+550,MS,F,17,R,GT3,T,4,2,other,other,course,mother,2,2,0,yes,yes,no,no,no,yes,yes,no,4,3,3,2,3,5,0,17,18,18,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+551,MS,M,16,U,LE3,A,2,2,other,services,course,father,2,2,0,no,yes,no,no,no,yes,yes,yes,4,1,2,2,2,5,0,12,13,13,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Male
+552,MS,M,17,U,GT3,T,3,2,other,other,other,father,2,2,0,no,yes,yes,no,yes,yes,yes,no,4,1,2,2,2,1,0,13,14,13,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Male
+553,MS,M,19,U,GT3,T,1,1,other,other,other,mother,1,2,2,no,yes,no,yes,yes,no,yes,no,4,4,3,3,4,4,2,9,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Male
+554,MS,M,17,U,LE3,A,1,0,other,other,home,mother,1,1,0,no,no,no,no,yes,yes,no,yes,4,1,2,1,1,5,4,11,11,12,Pass,Good,0,1-5,<2 hours,3,2,Mousinho da Silveira,Male
+555,MS,F,17,R,GT3,T,1,1,at_home,at_home,course,father,2,1,0,no,yes,no,yes,yes,no,yes,yes,3,5,5,2,2,4,3,10,11,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+556,MS,F,16,R,GT3,T,1,2,other,other,home,father,1,3,0,yes,yes,no,no,no,yes,yes,yes,4,3,4,1,1,3,5,13,14,13,Pass,Good,0,1-5,5-10 hours,3,2,Mousinho da Silveira,Female
+557,MS,M,16,R,LE3,T,1,2,other,at_home,course,mother,1,1,0,no,no,no,no,yes,yes,no,no,4,4,4,2,4,5,4,9,10,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+558,MS,F,17,R,GT3,T,3,1,other,other,course,mother,2,2,3,no,yes,no,yes,no,yes,yes,yes,5,4,4,1,1,5,2,7,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+559,MS,M,17,R,GT3,T,2,2,other,other,course,mother,2,1,0,no,no,no,yes,yes,no,no,yes,5,5,5,3,5,5,0,8,13,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Male
+560,MS,M,18,R,GT3,T,1,0,at_home,at_home,course,other,3,1,1,yes,yes,no,no,yes,yes,no,no,4,3,2,1,1,4,0,12,12,13,Pass,Good,0,0,<2 hours,3,1,Mousinho da Silveira,Male
+561,MS,M,17,R,GT3,T,1,1,other,services,course,mother,2,1,0,no,yes,no,yes,no,yes,yes,yes,4,5,5,1,3,2,0,10,9,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Male
+562,MS,M,18,U,LE3,T,1,1,at_home,at_home,course,mother,2,2,0,no,yes,no,yes,yes,yes,no,no,4,3,3,1,4,5,6,10,9,10,Pass,Sufficient,0,6-10,2-5 hours,2,3,Mousinho da Silveira,Male
+563,MS,F,16,R,LE3,T,2,2,other,services,course,father,1,2,0,no,no,no,yes,yes,yes,no,yes,5,4,3,1,1,1,0,11,13,12,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Female
+564,MS,M,17,U,GT3,T,2,2,other,other,course,mother,1,1,1,no,no,no,yes,yes,yes,no,yes,1,2,1,2,3,5,0,7,0,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+565,MS,M,16,R,GT3,T,3,2,services,other,course,father,2,1,0,no,no,no,no,yes,yes,yes,no,4,5,5,2,3,5,2,11,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+566,MS,M,16,R,LE3,T,1,1,at_home,other,course,mother,2,1,0,no,no,no,yes,yes,yes,yes,no,4,5,5,2,4,5,0,10,10,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+567,MS,M,18,R,GT3,T,1,1,services,other,course,other,2,1,1,no,yes,no,no,yes,no,yes,yes,5,3,3,2,3,5,2,9,7,9,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Male
+568,MS,M,18,R,GT3,T,3,2,services,other,course,mother,1,1,1,no,no,no,no,yes,no,yes,no,2,3,1,2,2,5,0,4,0,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+569,MS,M,19,U,GT3,T,3,2,at_home,services,course,mother,2,1,3,no,no,no,yes,yes,yes,no,no,3,2,1,1,1,3,4,6,11,9,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Male
+570,MS,M,18,U,GT3,T,3,3,at_home,at_home,course,mother,1,2,2,no,yes,no,yes,yes,no,yes,no,4,4,5,1,3,3,9,4,8,8,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Male
+571,MS,M,16,R,GT3,T,2,2,services,services,course,mother,2,1,0,no,yes,no,yes,yes,yes,yes,yes,5,4,3,2,4,4,6,7,8,8,Fail,Fail,1,6-10,<2 hours,1,3,Mousinho da Silveira,Male
+572,MS,M,19,U,GT3,T,2,1,at_home,other,course,other,2,1,3,no,no,no,yes,no,no,yes,yes,4,4,3,1,3,5,4,8,9,9,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Male
+573,MS,F,16,U,GT3,A,3,2,services,at_home,course,mother,2,2,2,no,yes,no,yes,yes,yes,no,yes,2,5,5,1,1,1,8,5,5,7,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+574,MS,F,17,U,GT3,T,1,1,other,at_home,course,mother,1,1,0,no,yes,no,yes,yes,yes,no,no,4,3,2,1,2,5,9,7,9,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Female
+575,MS,M,20,R,GT3,T,1,1,other,other,course,other,2,1,1,no,yes,no,no,yes,no,yes,yes,4,4,3,2,4,4,12,8,11,10,Pass,Sufficient,0,11+,<2 hours,2,4,Mousinho da Silveira,Male
+576,MS,F,18,R,GT3,A,4,3,services,services,course,mother,1,1,0,no,yes,no,no,yes,yes,yes,no,5,4,4,3,4,2,8,10,11,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Female
+577,MS,M,18,R,GT3,T,3,2,other,other,course,mother,2,1,0,no,yes,no,no,no,yes,yes,no,2,5,5,5,5,5,8,9,10,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Male
+578,MS,M,19,R,GT3,T,1,1,other,services,home,other,3,2,1,no,no,no,no,yes,yes,yes,no,5,4,4,3,3,2,8,10,9,11,Pass,Sufficient,0,6-10,2-5 hours,2,3,Mousinho da Silveira,Male
+579,MS,M,17,U,GT3,T,3,3,health,other,course,mother,2,2,1,no,yes,no,no,yes,yes,yes,no,4,5,4,2,3,3,4,8,9,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Male
+580,MS,M,18,U,LE3,T,1,3,at_home,services,course,mother,1,1,0,no,no,no,no,yes,no,yes,yes,4,3,3,2,3,3,0,9,10,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+581,MS,M,19,R,GT3,T,1,1,other,other,home,other,3,1,1,no,yes,no,no,yes,yes,yes,no,4,4,4,3,3,5,4,8,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+582,MS,F,18,U,GT3,A,1,2,at_home,other,course,mother,2,2,2,no,yes,no,no,yes,yes,no,no,4,3,3,1,1,5,2,6,8,8,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+583,MS,F,19,U,LE3,A,1,1,at_home,other,course,mother,1,1,0,no,yes,no,no,yes,no,no,no,1,4,4,1,1,5,0,6,8,7,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+584,MS,F,18,R,GT3,T,2,2,other,other,other,mother,2,1,1,no,no,no,no,yes,no,yes,yes,5,5,5,1,1,3,0,8,6,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+585,MS,F,17,R,GT3,T,0,0,at_home,other,course,mother,2,1,0,no,yes,no,no,yes,yes,yes,no,4,4,3,1,1,5,0,10,11,11,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Female
+586,MS,F,17,R,LE3,A,3,1,other,at_home,course,other,2,3,0,no,yes,yes,no,yes,no,no,no,4,2,3,2,2,3,5,8,7,8,Fail,Fail,1,1-5,5-10 hours,1,2,Mousinho da Silveira,Female
+587,MS,F,17,U,GT3,T,4,2,teacher,services,home,mother,1,2,0,yes,yes,no,yes,yes,yes,yes,no,5,5,5,1,3,5,0,8,8,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+588,MS,F,18,R,LE3,T,2,2,services,services,course,mother,1,2,1,no,yes,no,yes,yes,yes,yes,no,2,3,3,1,2,4,3,7,6,8,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+589,MS,F,17,U,GT3,T,4,1,health,at_home,course,mother,1,1,0,no,yes,no,no,yes,yes,no,yes,3,2,2,1,1,5,0,8,10,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+590,MS,F,17,U,LE3,T,1,2,at_home,other,course,father,1,1,0,no,no,no,no,yes,yes,yes,no,5,5,1,1,1,3,0,7,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Female
+591,MS,F,18,U,GT3,T,1,1,other,other,course,mother,3,2,2,no,no,no,yes,yes,yes,no,yes,3,4,4,2,2,5,3,7,8,7,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+592,MS,F,18,U,GT3,T,2,2,services,at_home,reputation,father,2,2,0,no,no,no,yes,no,yes,yes,no,4,3,5,1,1,1,2,12,13,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Mousinho da Silveira,Female
+593,MS,F,17,U,GT3,T,3,3,services,services,course,mother,2,1,0,no,yes,no,no,yes,yes,yes,no,4,4,3,1,1,4,0,11,12,13,Pass,Good,0,0,<2 hours,3,1,Mousinho da Silveira,Female
+594,MS,F,18,U,LE3,A,1,2,at_home,other,reputation,mother,2,2,0,no,no,no,no,yes,yes,yes,no,4,4,3,1,2,4,0,12,13,14,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+595,MS,F,18,U,GT3,T,4,4,teacher,teacher,reputation,mother,2,2,0,no,no,no,yes,no,yes,yes,no,4,3,5,1,2,1,0,18,18,18,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+596,MS,M,18,U,LE3,T,4,4,services,other,reputation,mother,1,1,0,no,yes,no,yes,yes,yes,yes,no,5,4,5,1,1,5,3,17,17,17,Pass,Excellent,0,1-5,<2 hours,5,2,Mousinho da Silveira,Male
+597,MS,F,17,U,GT3,T,4,2,other,other,course,mother,2,2,0,no,yes,no,no,yes,yes,yes,no,4,3,3,1,2,4,0,17,18,18,Pass,Excellent,0,0,2-5 hours,5,1,Mousinho da Silveira,Female
+598,MS,F,18,R,GT3,T,2,2,at_home,other,course,mother,3,2,1,no,no,no,yes,yes,yes,no,yes,4,3,3,1,1,4,0,9,0,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+599,MS,M,18,U,LE3,T,1,2,at_home,services,home,mother,2,1,0,no,yes,no,no,no,yes,no,no,4,1,4,5,5,1,8,10,11,11,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Male
+600,MS,M,18,R,GT3,T,4,4,at_home,services,other,mother,3,1,0,no,yes,yes,yes,yes,yes,yes,yes,2,5,5,1,1,1,5,12,13,14,Pass,Very Good,0,1-5,<2 hours,4,2,Mousinho da Silveira,Male
+601,MS,M,17,R,GT3,T,1,1,other,services,other,father,3,1,0,no,no,no,no,no,no,no,no,4,2,3,3,4,4,4,12,13,14,Pass,Very Good,0,1-5,<2 hours,4,2,Mousinho da Silveira,Male
+602,MS,F,18,U,GT3,T,2,2,other,other,course,mother,2,2,0,no,yes,no,no,no,yes,yes,yes,1,3,1,1,1,2,4,8,8,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+603,MS,F,18,U,LE3,T,2,2,services,services,course,father,2,3,0,no,no,no,no,yes,yes,yes,yes,5,4,5,1,4,3,0,11,12,13,Pass,Good,0,0,5-10 hours,3,1,Mousinho da Silveira,Female
+604,MS,F,18,R,LE3,A,4,2,teacher,other,reputation,mother,1,2,0,no,no,no,yes,yes,yes,yes,yes,5,3,1,1,1,5,0,5,0,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+605,MS,F,18,U,GT3,T,1,1,at_home,services,course,mother,3,2,1,no,no,no,no,yes,no,no,no,4,4,2,1,2,2,2,9,10,10,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+606,MS,F,19,U,GT3,T,1,1,at_home,services,other,father,2,1,1,no,no,no,no,yes,no,no,no,5,5,5,2,3,2,0,5,0,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+607,MS,F,17,U,GT3,T,4,2,teacher,other,course,father,2,4,0,no,no,no,no,yes,yes,yes,yes,4,2,3,3,1,5,0,18,18,18,Pass,Excellent,0,0,>10 hours,5,1,Mousinho da Silveira,Female
+608,MS,F,17,R,LE3,A,2,1,services,other,reputation,mother,2,2,0,no,no,no,yes,yes,yes,yes,yes,5,3,3,1,2,2,5,11,11,12,Pass,Good,0,1-5,2-5 hours,3,2,Mousinho da Silveira,Female
+609,MS,F,18,U,LE3,A,1,1,at_home,services,course,mother,1,2,0,no,no,no,no,yes,yes,no,yes,5,2,3,1,2,3,2,8,10,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Female
+610,MS,F,18,U,GT3,T,1,2,at_home,at_home,course,father,2,2,0,no,yes,no,no,yes,no,no,no,4,1,1,1,1,4,0,11,11,12,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Female
+611,MS,F,19,R,GT3,A,1,1,at_home,at_home,course,other,2,2,3,no,yes,no,yes,yes,no,no,yes,3,5,4,1,4,1,0,8,0,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+612,MS,F,18,R,GT3,T,2,2,services,other,home,mother,2,3,0,no,no,no,no,yes,yes,yes,yes,4,2,1,1,1,4,5,14,14,15,Pass,Very Good,0,1-5,5-10 hours,4,2,Mousinho da Silveira,Female
+613,MS,M,17,R,GT3,T,4,3,services,other,home,mother,2,2,1,no,yes,yes,yes,no,yes,yes,yes,4,5,5,1,3,2,4,10,11,11,Pass,Sufficient,0,1-5,2-5 hours,2,2,Mousinho da Silveira,Male
+614,MS,F,18,U,GT3,T,3,3,services,services,course,father,1,2,0,no,yes,no,no,yes,yes,no,yes,5,3,4,1,1,5,0,10,10,10,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+615,MS,F,17,R,GT3,T,4,4,teacher,services,other,father,2,2,0,no,yes,yes,yes,yes,yes,yes,no,4,3,3,1,2,5,2,12,12,12,Pass,Good,0,1-5,2-5 hours,3,2,Mousinho da Silveira,Female
+616,MS,F,17,U,LE3,A,3,2,services,other,reputation,mother,2,2,0,no,no,no,no,yes,yes,no,yes,1,2,3,1,2,5,0,15,14,15,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+617,MS,M,18,U,LE3,T,1,1,other,services,home,father,2,1,0,no,no,no,no,no,yes,yes,yes,3,3,2,1,2,3,2,14,13,14,Pass,Very Good,0,1-5,<2 hours,4,2,Mousinho da Silveira,Male
+618,MS,F,18,U,LE3,T,1,1,at_home,services,course,father,2,3,0,no,no,no,no,yes,yes,yes,no,5,3,2,1,1,4,0,19,17,18,Pass,Excellent,0,0,5-10 hours,5,1,Mousinho da Silveira,Female
+619,MS,F,18,R,LE3,A,1,2,at_home,other,course,mother,3,2,0,no,no,no,no,yes,yes,no,yes,4,3,4,1,4,5,0,16,15,15,Pass,Very Good,0,0,2-5 hours,4,1,Mousinho da Silveira,Female
+620,MS,F,18,U,GT3,T,3,3,services,services,other,mother,2,2,0,no,yes,no,no,yes,yes,yes,yes,4,3,2,1,3,3,6,13,12,13,Pass,Good,0,6-10,2-5 hours,3,3,Mousinho da Silveira,Female
+621,MS,F,17,U,LE3,T,4,4,at_home,at_home,course,mother,1,2,0,no,yes,no,yes,yes,yes,yes,yes,2,3,4,1,1,1,4,15,14,15,Pass,Very Good,0,1-5,2-5 hours,4,2,Mousinho da Silveira,Female
+622,MS,F,17,R,GT3,T,1,2,other,services,course,father,2,2,0,no,no,no,no,no,yes,no,no,3,2,2,1,2,3,0,13,13,13,Pass,Good,0,0,2-5 hours,3,1,Mousinho da Silveira,Female
+623,MS,M,18,R,GT3,T,1,3,at_home,other,course,mother,2,2,0,no,yes,yes,no,yes,yes,no,no,3,3,4,2,4,3,0,8,10,9,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Male
+624,MS,M,18,U,LE3,T,4,4,teacher,services,other,mother,2,3,0,no,no,no,no,yes,yes,yes,yes,4,2,2,2,2,5,0,15,16,16,Pass,Excellent,0,0,5-10 hours,5,1,Mousinho da Silveira,Male
+625,MS,F,17,R,GT3,T,1,1,other,services,reputation,mother,3,1,1,no,yes,no,no,yes,yes,yes,yes,5,2,1,1,2,1,0,8,8,9,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Female
+626,MS,F,18,U,GT3,T,2,3,at_home,services,course,father,2,1,0,no,yes,no,no,yes,yes,yes,yes,5,2,3,1,2,4,0,10,10,10,Pass,Sufficient,0,0,<2 hours,2,1,Mousinho da Silveira,Female
+627,MS,F,18,R,GT3,T,4,4,other,teacher,other,father,3,2,0,no,yes,no,no,no,yes,yes,yes,3,2,2,4,2,5,0,7,5,0,Fail,Fail,1,0,2-5 hours,1,1,Mousinho da Silveira,Female
+628,MS,M,18,R,LE3,T,1,2,at_home,services,other,father,3,1,0,no,yes,no,yes,yes,no,yes,yes,4,3,3,2,3,3,3,9,10,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
+629,MS,F,17,U,GT3,T,2,2,other,at_home,home,mother,1,3,0,no,no,no,yes,yes,yes,no,yes,3,4,3,1,1,3,8,10,11,12,Pass,Good,0,6-10,5-10 hours,3,3,Mousinho da Silveira,Female
+630,MS,F,17,R,GT3,T,1,2,other,other,course,mother,1,1,0,no,no,no,yes,yes,yes,yes,no,3,5,5,1,3,1,4,7,8,9,Fail,Fail,1,1-5,<2 hours,1,2,Mousinho da Silveira,Female
+631,MS,F,18,R,LE3,T,4,4,other,other,reputation,mother,2,3,0,no,no,no,no,yes,yes,yes,no,5,4,4,1,1,1,0,15,17,17,Pass,Excellent,0,0,5-10 hours,5,1,Mousinho da Silveira,Female
+632,MS,F,18,R,GT3,T,1,1,other,other,home,mother,4,3,0,no,no,no,no,yes,yes,yes,no,4,3,2,1,2,4,4,10,11,12,Pass,Good,0,1-5,5-10 hours,3,2,Mousinho da Silveira,Female
+633,MS,F,19,R,GT3,T,1,1,at_home,other,course,other,2,2,1,no,yes,no,no,yes,yes,yes,yes,4,3,3,1,1,3,4,7,8,9,Fail,Fail,1,1-5,2-5 hours,1,2,Mousinho da Silveira,Female
+634,MS,F,18,R,LE3,T,4,4,teacher,services,course,mother,1,2,0,no,no,no,yes,yes,yes,yes,no,5,4,3,3,4,2,1,13,14,14,Pass,Very Good,0,1-5,2-5 hours,4,2,Mousinho da Silveira,Female
+635,MS,F,18,U,GT3,T,3,3,other,other,home,mother,1,2,0,no,no,no,no,yes,yes,yes,yes,4,1,3,1,2,1,1,16,16,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Mousinho da Silveira,Female
+636,MS,F,17,R,GT3,T,3,1,at_home,other,reputation,mother,1,2,0,no,yes,no,yes,no,yes,yes,no,4,5,4,2,3,1,10,8,9,9,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+637,MS,M,18,U,GT3,T,4,4,teacher,teacher,home,father,1,2,0,no,no,no,yes,no,yes,yes,no,3,2,4,1,4,2,4,17,18,19,Pass,Excellent,0,1-5,2-5 hours,5,2,Mousinho da Silveira,Male
+638,MS,M,18,R,GT3,T,2,1,other,other,other,mother,2,1,0,no,no,no,yes,no,yes,yes,yes,4,4,3,1,3,5,0,7,7,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+639,MS,M,17,U,GT3,T,2,3,other,services,home,father,2,2,0,no,no,no,yes,yes,yes,yes,no,4,4,3,1,1,3,4,14,15,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Mousinho da Silveira,Male
+640,MS,M,19,R,GT3,T,1,1,other,services,other,mother,2,1,1,no,no,no,no,yes,yes,no,no,4,3,2,1,3,5,0,5,8,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+641,MS,M,18,R,GT3,T,4,2,other,other,home,father,2,1,1,no,no,yes,no,yes,yes,no,no,5,4,3,4,3,3,0,7,7,0,Fail,Fail,1,0,<2 hours,1,1,Mousinho da Silveira,Male
+642,MS,F,18,R,GT3,T,2,2,at_home,other,other,mother,2,3,0,no,no,no,no,yes,yes,no,no,5,3,3,1,3,4,0,14,17,15,Pass,Very Good,0,0,5-10 hours,4,1,Mousinho da Silveira,Female
+643,MS,F,17,U,GT3,T,4,3,teacher,other,other,mother,2,2,0,no,no,no,no,yes,yes,yes,no,5,5,4,1,1,1,0,6,9,11,Pass,Sufficient,0,0,2-5 hours,2,1,Mousinho da Silveira,Female
+644,MS,F,18,R,GT3,T,4,4,teacher,at_home,reputation,mother,3,1,0,no,yes,no,yes,yes,yes,yes,yes,4,4,3,2,2,5,4,7,9,10,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Female
+645,MS,F,19,R,GT3,T,2,3,services,other,course,mother,1,3,1,no,no,no,yes,no,yes,yes,no,5,4,2,1,2,5,4,10,11,10,Pass,Sufficient,0,1-5,5-10 hours,2,2,Mousinho da Silveira,Female
+646,MS,F,18,U,LE3,T,3,1,teacher,services,course,mother,1,2,0,no,yes,no,no,yes,yes,yes,no,4,3,4,1,1,1,4,15,15,16,Pass,Excellent,0,1-5,2-5 hours,5,2,Mousinho da Silveira,Female
+647,MS,F,18,U,GT3,T,1,1,other,other,course,mother,2,2,0,no,no,no,yes,yes,yes,no,no,1,1,1,1,1,5,6,11,12,9,Fail,Fail,1,6-10,2-5 hours,1,3,Mousinho da Silveira,Female
+648,MS,M,17,U,LE3,T,3,1,services,services,course,mother,2,1,0,no,no,no,no,no,yes,yes,no,2,4,5,3,4,2,6,10,10,10,Pass,Sufficient,0,6-10,<2 hours,2,3,Mousinho da Silveira,Male
+649,MS,M,18,R,LE3,T,3,2,services,other,course,mother,3,1,0,no,no,no,no,no,yes,yes,no,4,4,1,3,4,5,4,10,11,11,Pass,Sufficient,0,1-5,<2 hours,2,2,Mousinho da Silveira,Male
