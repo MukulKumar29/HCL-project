@@ -22,9 +22,8 @@ This project analyses student academic data to find performance patterns, the li
 | 6 | Python data cleaning | Complete |
 | 7 | SQLite database and SQL queries | Complete |
 | 8 | Python analysis, KPIs and charts | Complete |
-| 9 | Power BI dashboard | In progress |
-| 10 | Testing and documentation | In progress |
-
+| 9 | Power BI dashboard | Complete |
+| 10 | Testing and README | Complete |
 ## Dataset
 
 - **Name:** Student Performance, UCI Machine Learning Repository
@@ -55,6 +54,23 @@ The original file is kept unchanged in `data/raw/`.
 | Low-performing records | 100 (15.41%) |
 
 Main findings: records with past failures have much lower average final grades (0 failures: 12.51, 1 failure: 8.64); more weekly study time is associated with higher grades up to level 3; absences show a clear gap only at 11+ absences (average 10.65). Charts are in `reports/charts/` and the SQL outputs in `reports/sql_query_results.txt`. These are associations, not proof of cause.
+
+## Power BI Dashboard
+
+File: `dashboard/HCL_Student_Dashboard.pbix` (built with Power BI Desktop from `dashboard/dashboard_data.csv`).
+
+The dashboard has 4 KPI cards (Total Records, Average Final Grade, Pass Percentage, Low-Performing Count), 2 charts (records by performance category, average final grade by study time) and 2 slicers (school, study time). The dashboard values were checked against the Python and SQL results.
+
+| Check | Power BI | Python |
+|---|---|---|
+| Total records | 649 | 649 |
+| Average final grade | 11.91 | 11.91 |
+| Pass percentage | 84.59% | 84.59% |
+| Low-performing records | 100 | 100 |
+| Mousinho da Silveira filter: records / average grade | 226 / 10.65 | 226 / 10.65 |
+
+![Dashboard overview](dashboard/screenshots/dashboard_overview.png)
+![Dashboard with school filter](dashboard/screenshots/dashboard_filtered_ms.png)
 
 ## Folder Structure
 
@@ -102,3 +118,4 @@ Power BI: open `dashboard/HCL_Student_Dashboard.pbix` in Power BI Desktop (Windo
 - Results show associations, not causes.
 - This project does not predict future grades.
 - The documented grade scale is 0-20, but the highest observed grade is 19.
+- The dashboard is a compact version with 4 cards, 2 charts and 2 slicers.
